@@ -1,8 +1,24 @@
-15:10:16 **** Incremental Build of configuration Debug_FLASH for project OBD2_KIT3 ****
+00:15:42 **** Incremental Build of configuration Debug_FLASH for project OBD2_KIT3 ****
 make -j12 all 
 Building file: ../Sources/main.c
+Building file: ../Generated_Code/Cpu.c
 Invoking: Standard S32DS C Compiler
 arm-none-eabi-gcc "@Sources/main.args" -MMD -MP -MF"Sources/main.d" -MT"Sources/main.o" -o "Sources/main.o" "../Sources/main.c"
+Building file: ../Generated_Code/canCom1.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Generated_Code/Cpu.args" -MMD -MP -MF"Generated_Code/Cpu.d" -MT"Generated_Code/Cpu.o" -o "Generated_Code/Cpu.o" "../Generated_Code/Cpu.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Generated_Code/Cpu.args" -MMD -MP -MF"Generated_Code/canCom1.d" -MT"Generated_Code/canCom1.o" -o "Generated_Code/canCom1.o" "../Generated_Code/canCom1.c"
+Building file: ../Generated_Code/clockMan1.c
+Building file: ../Generated_Code/dmaController1.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Generated_Code/Cpu.args" -MMD -MP -MF"Generated_Code/clockMan1.d" -MT"Generated_Code/clockMan1.o" -o "Generated_Code/clockMan1.o" "../Generated_Code/clockMan1.c"
+Building file: ../Generated_Code/flexTimer_ic1.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Generated_Code/Cpu.args" -MMD -MP -MF"Generated_Code/dmaController1.d" -MT"Generated_Code/dmaController1.o" -o "Generated_Code/dmaController1.o" "../Generated_Code/dmaController1.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Generated_Code/Cpu.args" -MMD -MP -MF"Generated_Code/flexTimer_ic1.d" -MT"Generated_Code/flexTimer_ic1.o" -o "Generated_Code/flexTimer_ic1.o" "../Generated_Code/flexTimer_ic1.c"
+Building file: ../Generated_Code/flexTimer_ic2.c
 ../Sources/main.c: In function 'FlexCANInit':
 ../Sources/main.c:453:57: warning: passing argument 2 of 'FLEXCAN_DRV_InstallEventCallback' from incompatible pointer type [-Wincompatible-pointer-types]
           FLEXCAN_DRV_InstallEventCallback(INST_CANCOM1, CAN_RxCallback, &rxBuff);
@@ -11,8 +27,32 @@ In file included from C:/Users/LEGION/Documents/GitHub/Fsoft_phase2_G8/OBD2_KIT3
                  from ../Sources/main.c:27:
 C:/Users/LEGION/Documents/GitHub/Fsoft_phase2_G8/OBD2_KIT3/SDK/platform/drivers/inc/flexcan_driver.h:850:6: note: expected 'flexcan_callback_t {aka void (*)(unsigned char,  enum <anonymous>,  long unsigned int,  struct FlexCANState *)}' but argument is of type 'void (*)(uint8_t,  flexcan_event_type_t,  uint32_t,  void *) {aka void (*)(unsigned char,  enum <anonymous>,  long unsigned int,  void *)}'
  void FLEXCAN_DRV_InstallEventCallback(uint8_t instance,
+Building file: ../Generated_Code/lpTmr1.c
       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Generated_Code/Cpu.args" -MMD -MP -MF"Generated_Code/flexTimer_ic2.d" -MT"Generated_Code/flexTimer_ic2.o" -o "Generated_Code/flexTimer_ic2.o" "../Generated_Code/flexTimer_ic2.c"
+Invoking: Standard S32DS C Compiler
+Building file: ../Generated_Code/pin_mux.c
+Finished building: ../Generated_Code/Cpu.c
+Invoking: Standard S32DS C Compiler
+Finished building: ../Generated_Code/canCom1.c
 Finished building: ../Sources/main.c
+Finished building: ../Generated_Code/clockMan1.c
+ 
+ 
+arm-none-eabi-gcc "@Generated_Code/Cpu.args" -MMD -MP -MF"Generated_Code/pin_mux.d" -MT"Generated_Code/pin_mux.o" -o "Generated_Code/pin_mux.o" "../Generated_Code/pin_mux.c"
+ 
+ 
+arm-none-eabi-gcc "@Generated_Code/Cpu.args" -MMD -MP -MF"Generated_Code/lpTmr1.d" -MT"Generated_Code/lpTmr1.o" -o "Generated_Code/lpTmr1.o" "../Generated_Code/lpTmr1.c"
+Finished building: ../Generated_Code/flexTimer_ic1.c
+Finished building: ../Generated_Code/dmaController1.c
+ 
+Finished building: ../Generated_Code/flexTimer_ic2.c
+ 
+ 
+Finished building: ../Generated_Code/pin_mux.c
+ 
+Finished building: ../Generated_Code/lpTmr1.c
  
 Building target: OBD2_KIT3.elf
 Invoking: Standard S32DS C Linker
@@ -22,6 +62,22 @@ Finished building target: OBD2_KIT3.elf
 Invoking: Standard S32DS Print Size
 arm-none-eabi-size --format=berkeley OBD2_KIT3.elf
    text	   data	    bss	    dec	    hex	filename
-  26024	   1240	   3568	  30832	   7870	OBD2_KIT3.elf
+  30944	   1364	   3688	  35996	   8c9c	OBD2_KIT3.elf
+Finished building: OBD2_KIT3.siz
+ 
+00:15:46 **** Incremental Build of configuration Debug_FLASH for project OBD2_KIT3 ****
+make -j12 all 
+Invoking: Standard S32DS Print Size
+arm-none-eabi-size --format=berkeley OBD2_KIT3.elf
+   text	   data	    bss	    dec	    hex	filename
+  30944	   1364	   3688	  35996	   8c9c	OBD2_KIT3.elf
+Finished building: OBD2_KIT3.siz
+ 
+00:20:40 **** Incremental Build of configuration Debug_FLASH for project OBD2_KIT3 ****
+make -j12 all 
+Invoking: Standard S32DS Print Size
+arm-none-eabi-size --format=berkeley OBD2_KIT3.elf
+   text	   data	    bss	    dec	    hex	filename
+  30944	   1364	   3688	  35996	   8c9c	OBD2_KIT3.elf
 Finished building: OBD2_KIT3.siz
  

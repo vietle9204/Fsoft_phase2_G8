@@ -161,6 +161,168 @@
         <NotCreatedByDefault>false</NotCreatedByDefault>
       </SynchronizedStaticFile>
       <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\rtos\osif\osif.h</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\rtos\osif\osif.h</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\rtos\osif\osif_baremetal.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\rtos\osif\osif_baremetal.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lin\lin_common.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lin\lin_common.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lin\lin_driver.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lin\lin_driver.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lin\lin_irq.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lin\lin_irq.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\inc\lin_driver.h</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\inc\lin_driver.h</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\inc\lpuart_driver.h</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\inc\lpuart_driver.h</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_driver.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_driver.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_hw_access.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_hw_access.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_irq.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_irq.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_hw_access.h</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_hw_access.h</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_irq.h</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_irq.h</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lin_lpuart_driver.h</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lpuart\lin_lpuart_driver.h</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lin_lpuart_driver.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lpuart\lin_lpuart_driver.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lptmr\lptmr_driver.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lptmr\lptmr_driver.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lptmr\lptmr_hw_access.c</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lptmr\lptmr_hw_access.c</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lptmr\lptmr_hw_access.h</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\src\lptmr\lptmr_hw_access.h</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
+        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\inc\lptmr_driver.h</SrcFileName>
+        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
+        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
+        <PrjFileName>SDK\platform\drivers\inc\lptmr_driver.h</PrjFileName>
+        <PrjFileHash>{hash-not-available}</PrjFileHash>
+        <NoMoreGenerated>false</NoMoreGenerated>
+        <NotCreatedByDefault>false</NotCreatedByDefault>
+      </SynchronizedStaticFile>
+      <SynchronizedStaticFile>
         <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\edma\edma_driver.c</SrcFileName>
         <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
         <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
@@ -215,24 +377,6 @@
         <NotCreatedByDefault>false</NotCreatedByDefault>
       </SynchronizedStaticFile>
       <SynchronizedStaticFile>
-        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\rtos\osif\osif.h</SrcFileName>
-        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
-        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
-        <PrjFileName>SDK\rtos\osif\osif.h</PrjFileName>
-        <PrjFileHash>{hash-not-available}</PrjFileHash>
-        <NoMoreGenerated>false</NoMoreGenerated>
-        <NotCreatedByDefault>false</NotCreatedByDefault>
-      </SynchronizedStaticFile>
-      <SynchronizedStaticFile>
-        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\rtos\osif\osif_baremetal.c</SrcFileName>
-        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
-        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
-        <PrjFileName>SDK\rtos\osif\osif_baremetal.c</PrjFileName>
-        <PrjFileHash>{hash-not-available}</PrjFileHash>
-        <NoMoreGenerated>false</NoMoreGenerated>
-        <NotCreatedByDefault>false</NotCreatedByDefault>
-      </SynchronizedStaticFile>
-      <SynchronizedStaticFile>
         <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\flexcan\flexcan_hw_access.c</SrcFileName>
         <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
         <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
@@ -282,60 +426,6 @@
         <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
         <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
         <PrjFileName>SDK\platform\drivers\inc\flexcan_driver.h</PrjFileName>
-        <PrjFileHash>{hash-not-available}</PrjFileHash>
-        <NoMoreGenerated>false</NoMoreGenerated>
-        <NotCreatedByDefault>false</NotCreatedByDefault>
-      </SynchronizedStaticFile>
-      <SynchronizedStaticFile>
-        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_hw_access.c</SrcFileName>
-        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
-        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
-        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_hw_access.c</PrjFileName>
-        <PrjFileHash>{hash-not-available}</PrjFileHash>
-        <NoMoreGenerated>false</NoMoreGenerated>
-        <NotCreatedByDefault>false</NotCreatedByDefault>
-      </SynchronizedStaticFile>
-      <SynchronizedStaticFile>
-        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_hw_access.h</SrcFileName>
-        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
-        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
-        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_hw_access.h</PrjFileName>
-        <PrjFileHash>{hash-not-available}</PrjFileHash>
-        <NoMoreGenerated>false</NoMoreGenerated>
-        <NotCreatedByDefault>false</NotCreatedByDefault>
-      </SynchronizedStaticFile>
-      <SynchronizedStaticFile>
-        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_driver.c</SrcFileName>
-        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
-        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
-        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_driver.c</PrjFileName>
-        <PrjFileHash>{hash-not-available}</PrjFileHash>
-        <NoMoreGenerated>false</NoMoreGenerated>
-        <NotCreatedByDefault>false</NotCreatedByDefault>
-      </SynchronizedStaticFile>
-      <SynchronizedStaticFile>
-        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_irq.c</SrcFileName>
-        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
-        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
-        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_irq.c</PrjFileName>
-        <PrjFileHash>{hash-not-available}</PrjFileHash>
-        <NoMoreGenerated>false</NoMoreGenerated>
-        <NotCreatedByDefault>false</NotCreatedByDefault>
-      </SynchronizedStaticFile>
-      <SynchronizedStaticFile>
-        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\src\lpuart\lpuart_irq.h</SrcFileName>
-        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
-        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
-        <PrjFileName>SDK\platform\drivers\src\lpuart\lpuart_irq.h</PrjFileName>
-        <PrjFileHash>{hash-not-available}</PrjFileHash>
-        <NoMoreGenerated>false</NoMoreGenerated>
-        <NotCreatedByDefault>false</NotCreatedByDefault>
-      </SynchronizedStaticFile>
-      <SynchronizedStaticFile>
-        <SrcFileName>C:\NXP\S32DS_ARM_v2.2\eclipse\ProcessorExpert\..\..\S32DS\software\S32SDK_S32K1xx_RTM_3.0.0\platform\drivers\inc\lpuart_driver.h</SrcFileName>
-        <OrigSrcFileHash>{hash-not-available}</OrigSrcFileHash>
-        <ReviewedSrcFileHash>{hash-not-available}</ReviewedSrcFileHash>
-        <PrjFileName>SDK\platform\drivers\inc\lpuart_driver.h</PrjFileName>
         <PrjFileHash>{hash-not-available}</PrjFileHash>
         <NoMoreGenerated>false</NoMoreGenerated>
         <NotCreatedByDefault>false</NotCreatedByDefault>
@@ -443,27 +533,31 @@
         <Line>Events</Line>
       </GenEventModules>
       <GenMethodsInEvents lines_count="0" />
-      <GenAllModules lines_count="7">
+      <GenAllModules lines_count="9">
         <Line>canCom1</Line>
         <Line>clockMan1</Line>
         <Line>Cpu</Line>
         <Line>dmaController1</Line>
         <Line>Events</Line>
+        <Line>lin1</Line>
+        <Line>lpTmr1</Line>
         <Line>lpuart1</Line>
         <Line>pin_mux</Line>
       </GenAllModules>
       <GenExternModules lines_count="0" />
-      <GenBeanModules lines_count="5">
+      <GenBeanModules lines_count="7">
         <Line>pin_mux</Line>
         <Line>clockMan1</Line>
-        <Line>canCom1</Line>
-        <Line>dmaController1</Line>
+        <Line>lin1</Line>
+        <Line>lpTmr1</Line>
         <Line>lpuart1</Line>
+        <Line>dmaController1</Line>
+        <Line>canCom1</Line>
       </GenBeanModules>
     </GenFiles>
     <SignalListFile />
     <DestinationCompiler>GNUC</DestinationCompiler>
-    <ProjectModificationStamp>7</ProjectModificationStamp>
+    <ProjectModificationStamp>2</ProjectModificationStamp>
   </Options>
   <CpuID_1>
     <Generated>true</Generated>
@@ -471,8 +565,8 @@
     <GenComponentVersion>01.197</GenComponentVersion>
     <GenDriverVersion>01.00</GenDriverVersion>
     <GenEventModule>Events</GenEventModule>
-    <HeaderAge>1528661200</HeaderAge>
-    <CodeAge>1528661200</CodeAge>
+    <HeaderAge>1528729927</HeaderAge>
+    <CodeAge>1528729927</CodeAge>
     <AsemblAge>-1</AsemblAge>
     <GenNumMethods>3</GenNumMethods>
     <SystemInit>true</SystemInit>
@@ -504,8 +598,8 @@
     <GenComponentVersion>1.2.0</GenComponentVersion>
     <GenDriverVersion>1.4</GenDriverVersion>
     <GenEventModule />
-    <HeaderAge>1528661210</HeaderAge>
-    <CodeAge>1528661210</CodeAge>
+    <HeaderAge>1528729927</HeaderAge>
+    <CodeAge>1528729927</CodeAge>
     <AsemblAge>-1</AsemblAge>
     <GenNumMethods>25</GenNumMethods>
     <PINS_DRV_Init>true</PINS_DRV_Init>
@@ -551,8 +645,8 @@
     <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
     <GenDriverVersion>01.00</GenDriverVersion>
     <GenEventModule />
-    <HeaderAge>1528472370</HeaderAge>
-    <CodeAge>1528472370</CodeAge>
+    <HeaderAge>1528729927</HeaderAge>
+    <CodeAge>1528729927</CodeAge>
     <AsemblAge>-1</AsemblAge>
     <GenNumMethods>6</GenNumMethods>
     <CLOCK_DRV_Init>true</CLOCK_DRV_Init>
@@ -612,12 +706,232 @@
   </ComponentID_4>
   <ComponentID_5>
     <Generated>true</Generated>
+    <GenCompName>lin1</GenCompName>
+    <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
+    <GenDriverVersion>01.00</GenDriverVersion>
+    <GenEventModule>Events</GenEventModule>
+    <HeaderAge>1528729927</HeaderAge>
+    <CodeAge>1528729927</CodeAge>
+    <AsemblAge>-1</AsemblAge>
+    <GenNumMethods>24</GenNumMethods>
+    <LIN_DRV_Init>true</LIN_DRV_Init>
+    <LIN_DRV_Deinit>true</LIN_DRV_Deinit>
+    <LIN_DRV_GetDefaultConfig>true</LIN_DRV_GetDefaultConfig>
+    <LIN_DRV_InstallCallback>true</LIN_DRV_InstallCallback>
+    <LIN_DRV_SendFrameDataBlocking>true</LIN_DRV_SendFrameDataBlocking>
+    <LIN_DRV_SendFrameData>true</LIN_DRV_SendFrameData>
+    <LIN_DRV_GetTransmitStatus>true</LIN_DRV_GetTransmitStatus>
+    <LIN_DRV_AbortTransferData>true</LIN_DRV_AbortTransferData>
+    <LIN_DRV_ReceiveFrameDataBlocking>true</LIN_DRV_ReceiveFrameDataBlocking>
+    <LIN_DRV_ReceiveFrameData>true</LIN_DRV_ReceiveFrameData>
+    <LIN_DRV_GetReceiveStatus>true</LIN_DRV_GetReceiveStatus>
+    <LIN_DRV_GoToSleepMode>true</LIN_DRV_GoToSleepMode>
+    <LIN_DRV_GotoIdleState>true</LIN_DRV_GotoIdleState>
+    <LIN_DRV_SendWakeupSignal>true</LIN_DRV_SendWakeupSignal>
+    <LIN_DRV_GetCurrentNodeState>true</LIN_DRV_GetCurrentNodeState>
+    <LIN_DRV_TimeoutService>true</LIN_DRV_TimeoutService>
+    <LIN_DRV_SetTimeoutCounter>true</LIN_DRV_SetTimeoutCounter>
+    <LIN_DRV_MasterSendHeader>true</LIN_DRV_MasterSendHeader>
+    <LIN_DRV_EnableIRQ>true</LIN_DRV_EnableIRQ>
+    <LIN_DRV_DisableIRQ>true</LIN_DRV_DisableIRQ>
+    <LIN_DRV_IRQHandler>true</LIN_DRV_IRQHandler>
+    <LIN_DRV_ProcessParity>true</LIN_DRV_ProcessParity>
+    <LIN_DRV_MakeChecksumByte>true</LIN_DRV_MakeChecksumByte>
+    <LIN_DRV_AutoBaudCapture>true</LIN_DRV_AutoBaudCapture>
+    <GenNumEvents>1</GenNumEvents>
+    <Callback_Selected>0</Callback_Selected>
+    <Callback_Name />
+    <Callback_Priority>interrupts disabled</Callback_Priority>
+    <GenSmartUserChangesDetected_Header>false</GenSmartUserChangesDetected_Header>
+    <GenSmartUserChangesDetected_Code>false</GenSmartUserChangesDetected_Code>
+    <GenSmartUserChangesDetected_Asembl>false</GenSmartUserChangesDetected_Asembl>
+    <GenMethodPos>0</GenMethodPos>
+    <GenExtraFilesCount>12</GenExtraFilesCount>
+    <ExtraFile0>SDK\platform\drivers\src\lpuart\lin_lpuart_driver.c</ExtraFile0>
+    <ExtraFile1>SDK\platform\drivers\src\lpuart\lin_lpuart_driver.h</ExtraFile1>
+    <ExtraFile2>SDK\platform\drivers\src\lpuart\lpuart_irq.h</ExtraFile2>
+    <ExtraFile3>SDK\platform\drivers\src\lpuart\lpuart_hw_access.h</ExtraFile3>
+    <ExtraFile4>SDK\platform\drivers\src\lpuart\lpuart_irq.c</ExtraFile4>
+    <ExtraFile5>SDK\platform\drivers\src\lpuart\lpuart_hw_access.c</ExtraFile5>
+    <ExtraFile6>SDK\platform\drivers\src\lpuart\lpuart_driver.c</ExtraFile6>
+    <ExtraFile7>SDK\platform\drivers\inc\lpuart_driver.h</ExtraFile7>
+    <ExtraFile8>SDK\platform\drivers\inc\lin_driver.h</ExtraFile8>
+    <ExtraFile9>SDK\platform\drivers\src\lin\lin_irq.c</ExtraFile9>
+    <ExtraFile10>SDK\platform\drivers\src\lin\lin_driver.c</ExtraFile10>
+    <ExtraFile11>SDK\platform\drivers\src\lin\lin_common.c</ExtraFile11>
+  </ComponentID_5>
+  <ComponentID_6>
+    <Generated>true</Generated>
+    <GenCompName>osif1</GenCompName>
+    <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
+    <GenDriverVersion>01.00</GenDriverVersion>
+    <GenEventModule />
+    <HeaderAge>-1</HeaderAge>
+    <CodeAge>-1</CodeAge>
+    <AsemblAge>-1</AsemblAge>
+    <GenNumMethods>10</GenNumMethods>
+    <OSIF_TimeDelay>true</OSIF_TimeDelay>
+    <OSIF_MutexLock>true</OSIF_MutexLock>
+    <OSIF_MutexUnlock>true</OSIF_MutexUnlock>
+    <OSIF_MutexCreate>true</OSIF_MutexCreate>
+    <OSIF_MutexDestroy>true</OSIF_MutexDestroy>
+    <OSIF_SemaWait>true</OSIF_SemaWait>
+    <OSIF_SemaPost>true</OSIF_SemaPost>
+    <OSIF_SemaCreate>true</OSIF_SemaCreate>
+    <OSIF_SemaDestroy>true</OSIF_SemaDestroy>
+    <OSIF_GetMilliseconds>true</OSIF_GetMilliseconds>
+    <GenNumEvents>0</GenNumEvents>
+    <GenSmartUserChangesDetected_Header>false</GenSmartUserChangesDetected_Header>
+    <GenSmartUserChangesDetected_Code>false</GenSmartUserChangesDetected_Code>
+    <GenSmartUserChangesDetected_Asembl>false</GenSmartUserChangesDetected_Asembl>
+    <GenMethodPos>0</GenMethodPos>
+    <GenExtraFilesCount>2</GenExtraFilesCount>
+    <ExtraFile0>SDK\rtos\osif\osif_baremetal.c</ExtraFile0>
+    <ExtraFile1>SDK\rtos\osif\osif.h</ExtraFile1>
+  </ComponentID_6>
+  <ComponentID_8>
+    <Generated>true</Generated>
+    <GenCompName>lpTmr1</GenCompName>
+    <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
+    <GenDriverVersion>01.00</GenDriverVersion>
+    <GenEventModule />
+    <HeaderAge>1528729927</HeaderAge>
+    <CodeAge>1528729927</CodeAge>
+    <AsemblAge>-1</AsemblAge>
+    <GenNumMethods>17</GenNumMethods>
+    <LPTMR_DRV_InitConfigStruct>true</LPTMR_DRV_InitConfigStruct>
+    <LPTMR_DRV_Init>true</LPTMR_DRV_Init>
+    <LPTMR_DRV_SetConfig>true</LPTMR_DRV_SetConfig>
+    <LPTMR_DRV_GetConfig>true</LPTMR_DRV_GetConfig>
+    <LPTMR_DRV_Deinit>true</LPTMR_DRV_Deinit>
+    <LPTMR_DRV_SetCompareValueByCount>true</LPTMR_DRV_SetCompareValueByCount>
+    <LPTMR_DRV_GetCompareValueByCount>true</LPTMR_DRV_GetCompareValueByCount>
+    <LPTMR_DRV_SetCompareValueByUs>true</LPTMR_DRV_SetCompareValueByUs>
+    <LPTMR_DRV_GetCompareValueByUs>true</LPTMR_DRV_GetCompareValueByUs>
+    <LPTMR_DRV_GetCompareFlag>true</LPTMR_DRV_GetCompareFlag>
+    <LPTMR_DRV_ClearCompareFlag>true</LPTMR_DRV_ClearCompareFlag>
+    <LPTMR_DRV_IsRunning>true</LPTMR_DRV_IsRunning>
+    <LPTMR_DRV_SetInterrupt>true</LPTMR_DRV_SetInterrupt>
+    <LPTMR_DRV_GetCounterValueByCount>true</LPTMR_DRV_GetCounterValueByCount>
+    <LPTMR_DRV_StartCounter>true</LPTMR_DRV_StartCounter>
+    <LPTMR_DRV_StopCounter>true</LPTMR_DRV_StopCounter>
+    <LPTMR_DRV_SetPinConfiguration>true</LPTMR_DRV_SetPinConfiguration>
+    <GenNumEvents>0</GenNumEvents>
+    <GenSmartUserChangesDetected_Header>false</GenSmartUserChangesDetected_Header>
+    <GenSmartUserChangesDetected_Code>false</GenSmartUserChangesDetected_Code>
+    <GenSmartUserChangesDetected_Asembl>false</GenSmartUserChangesDetected_Asembl>
+    <GenMethodPos>0</GenMethodPos>
+    <GenExtraFilesCount>4</GenExtraFilesCount>
+    <ExtraFile0>SDK\platform\drivers\inc\lptmr_driver.h</ExtraFile0>
+    <ExtraFile1>SDK\platform\drivers\src\lptmr\lptmr_hw_access.h</ExtraFile1>
+    <ExtraFile2>SDK\platform\drivers\src\lptmr\lptmr_hw_access.c</ExtraFile2>
+    <ExtraFile3>SDK\platform\drivers\src\lptmr\lptmr_driver.c</ExtraFile3>
+  </ComponentID_8>
+  <ComponentID_9>
+    <Generated>true</Generated>
+    <GenCompName>lpuart1</GenCompName>
+    <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
+    <GenDriverVersion>01.00</GenDriverVersion>
+    <GenEventModule />
+    <HeaderAge>1528729927</HeaderAge>
+    <CodeAge>1528729927</CodeAge>
+    <AsemblAge>-1</AsemblAge>
+    <GenNumMethods>19</GenNumMethods>
+    <LPUART_DRV_GetDefaultConfig>true</LPUART_DRV_GetDefaultConfig>
+    <LPUART_DRV_Init>true</LPUART_DRV_Init>
+    <LPUART_DRV_Deinit>true</LPUART_DRV_Deinit>
+    <LPUART_DRV_InstallRxCallback>true</LPUART_DRV_InstallRxCallback>
+    <LPUART_DRV_InstallTxCallback>true</LPUART_DRV_InstallTxCallback>
+    <LPUART_DRV_SendDataBlocking>true</LPUART_DRV_SendDataBlocking>
+    <LPUART_DRV_SendDataPolling>true</LPUART_DRV_SendDataPolling>
+    <LPUART_DRV_SendData>true</LPUART_DRV_SendData>
+    <LPUART_DRV_GetTransmitStatus>true</LPUART_DRV_GetTransmitStatus>
+    <LPUART_DRV_AbortSendingData>true</LPUART_DRV_AbortSendingData>
+    <LPUART_DRV_ReceiveDataBlocking>true</LPUART_DRV_ReceiveDataBlocking>
+    <LPUART_DRV_ReceiveDataPolling>true</LPUART_DRV_ReceiveDataPolling>
+    <LPUART_DRV_ReceiveData>true</LPUART_DRV_ReceiveData>
+    <LPUART_DRV_GetReceiveStatus>true</LPUART_DRV_GetReceiveStatus>
+    <LPUART_DRV_AbortReceivingData>true</LPUART_DRV_AbortReceivingData>
+    <LPUART_DRV_SetBaudRate>true</LPUART_DRV_SetBaudRate>
+    <LPUART_DRV_GetBaudRate>true</LPUART_DRV_GetBaudRate>
+    <LPUART_DRV_SetTxBuffer>true</LPUART_DRV_SetTxBuffer>
+    <LPUART_DRV_SetRxBuffer>true</LPUART_DRV_SetRxBuffer>
+    <GenNumEvents>0</GenNumEvents>
+    <GenSmartUserChangesDetected_Header>false</GenSmartUserChangesDetected_Header>
+    <GenSmartUserChangesDetected_Code>false</GenSmartUserChangesDetected_Code>
+    <GenSmartUserChangesDetected_Asembl>false</GenSmartUserChangesDetected_Asembl>
+    <GenMethodPos>0</GenMethodPos>
+    <GenExtraFilesCount>6</GenExtraFilesCount>
+    <ExtraFile0>SDK\platform\drivers\inc\lpuart_driver.h</ExtraFile0>
+    <ExtraFile1>SDK\platform\drivers\src\lpuart\lpuart_irq.h</ExtraFile1>
+    <ExtraFile2>SDK\platform\drivers\src\lpuart\lpuart_irq.c</ExtraFile2>
+    <ExtraFile3>SDK\platform\drivers\src\lpuart\lpuart_driver.c</ExtraFile3>
+    <ExtraFile4>SDK\platform\drivers\src\lpuart\lpuart_hw_access.h</ExtraFile4>
+    <ExtraFile5>SDK\platform\drivers\src\lpuart\lpuart_hw_access.c</ExtraFile5>
+  </ComponentID_9>
+  <ComponentID_10>
+    <Generated>true</Generated>
+    <GenCompName>dmaController1</GenCompName>
+    <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
+    <GenDriverVersion>01.00</GenDriverVersion>
+    <GenEventModule />
+    <HeaderAge>1528729927</HeaderAge>
+    <CodeAge>1528729927</CodeAge>
+    <AsemblAge>-1</AsemblAge>
+    <GenNumMethods>32</GenNumMethods>
+    <EDMA_DRV_Init>true</EDMA_DRV_Init>
+    <EDMA_DRV_Deinit>true</EDMA_DRV_Deinit>
+    <EDMA_DRV_ChannelInit>true</EDMA_DRV_ChannelInit>
+    <EDMA_DRV_ReleaseChannel>true</EDMA_DRV_ReleaseChannel>
+    <EDMA_DRV_StartChannel>true</EDMA_DRV_StartChannel>
+    <EDMA_DRV_StopChannel>true</EDMA_DRV_StopChannel>
+    <EDMA_DRV_InstallCallback>true</EDMA_DRV_InstallCallback>
+    <EDMA_DRV_GetChannelStatus>true</EDMA_DRV_GetChannelStatus>
+    <EDMA_DRV_PushConfigToReg>true</EDMA_DRV_PushConfigToReg>
+    <EDMA_DRV_PushConfigToSTCD>true</EDMA_DRV_PushConfigToSTCD>
+    <EDMA_DRV_ConfigSingleBlockTransfer>true</EDMA_DRV_ConfigSingleBlockTransfer>
+    <EDMA_DRV_ConfigLoopTransfer>true</EDMA_DRV_ConfigLoopTransfer>
+    <EDMA_DRV_ConfigScatterGatherTransfer>true</EDMA_DRV_ConfigScatterGatherTransfer>
+    <EDMA_DRV_ConfigMultiBlockTransfer>true</EDMA_DRV_ConfigMultiBlockTransfer>
+    <EDMA_DRV_CancelTransfer>true</EDMA_DRV_CancelTransfer>
+    <EDMA_DRV_SetChannelRequestAndTrigger>true</EDMA_DRV_SetChannelRequestAndTrigger>
+    <EDMA_DRV_ClearTCD>true</EDMA_DRV_ClearTCD>
+    <EDMA_DRV_SetSrcAddr>true</EDMA_DRV_SetSrcAddr>
+    <EDMA_DRV_SetSrcOffset>true</EDMA_DRV_SetSrcOffset>
+    <EDMA_DRV_SetSrcReadChunkSize>true</EDMA_DRV_SetSrcReadChunkSize>
+    <EDMA_DRV_SetDestAddr>true</EDMA_DRV_SetDestAddr>
+    <EDMA_DRV_SetDestOffset>true</EDMA_DRV_SetDestOffset>
+    <EDMA_DRV_SetDestWriteChunkSize>true</EDMA_DRV_SetDestWriteChunkSize>
+    <EDMA_DRV_SetMinorLoopBlockSize>true</EDMA_DRV_SetMinorLoopBlockSize>
+    <EDMA_DRV_SetMajorLoopIterationCount>true</EDMA_DRV_SetMajorLoopIterationCount>
+    <EDMA_DRV_GetRemainingMajorIterationsCount>true</EDMA_DRV_GetRemainingMajorIterationsCount>
+    <EDMA_DRV_SetScatterGatherLink>true</EDMA_DRV_SetScatterGatherLink>
+    <EDMA_DRV_DisableRequestsOnTransferComplete>true</EDMA_DRV_DisableRequestsOnTransferComplete>
+    <EDMA_DRV_SetSrcLastAddrAdjustment>true</EDMA_DRV_SetSrcLastAddrAdjustment>
+    <EDMA_DRV_SetDestLastAddrAdjustment>true</EDMA_DRV_SetDestLastAddrAdjustment>
+    <EDMA_DRV_ConfigureInterrupt>true</EDMA_DRV_ConfigureInterrupt>
+    <EDMA_DRV_TriggerSwRequest>true</EDMA_DRV_TriggerSwRequest>
+    <GenNumEvents>0</GenNumEvents>
+    <GenSmartUserChangesDetected_Header>false</GenSmartUserChangesDetected_Header>
+    <GenSmartUserChangesDetected_Code>false</GenSmartUserChangesDetected_Code>
+    <GenSmartUserChangesDetected_Asembl>false</GenSmartUserChangesDetected_Asembl>
+    <GenMethodPos>0</GenMethodPos>
+    <GenExtraFilesCount>6</GenExtraFilesCount>
+    <ExtraFile0>SDK\platform\drivers\inc\edma_driver.h</ExtraFile0>
+    <ExtraFile1>SDK\platform\drivers\src\edma\edma_irq.h</ExtraFile1>
+    <ExtraFile2>SDK\platform\drivers\src\edma\edma_hw_access.h</ExtraFile2>
+    <ExtraFile3>SDK\platform\drivers\src\edma\edma_irq.c</ExtraFile3>
+    <ExtraFile4>SDK\platform\drivers\src\edma\edma_hw_access.c</ExtraFile4>
+    <ExtraFile5>SDK\platform\drivers\src\edma\edma_driver.c</ExtraFile5>
+  </ComponentID_10>
+  <ComponentID_11>
+    <Generated>true</Generated>
     <GenCompName>canCom1</GenCompName>
     <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
     <GenDriverVersion>01.00</GenDriverVersion>
     <GenEventModule />
-    <HeaderAge>1528472370</HeaderAge>
-    <CodeAge>1528593114</CodeAge>
+    <HeaderAge>1528729927</HeaderAge>
+    <CodeAge>1528729927</CodeAge>
     <AsemblAge>-1</AsemblAge>
     <GenNumMethods>34</GenNumMethods>
     <FLEXCAN_DRV_SetBitrate>true</FLEXCAN_DRV_SetBitrate>
@@ -666,132 +980,6 @@
     <ExtraFile3>SDK\platform\drivers\src\flexcan\flexcan_driver.c</ExtraFile3>
     <ExtraFile4>SDK\platform\drivers\src\flexcan\flexcan_hw_access.h</ExtraFile4>
     <ExtraFile5>SDK\platform\drivers\src\flexcan\flexcan_hw_access.c</ExtraFile5>
-  </ComponentID_5>
-  <ComponentID_6>
-    <Generated>true</Generated>
-    <GenCompName>dmaController1</GenCompName>
-    <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
-    <GenDriverVersion>01.00</GenDriverVersion>
-    <GenEventModule />
-    <HeaderAge>1528472370</HeaderAge>
-    <CodeAge>1528472370</CodeAge>
-    <AsemblAge>-1</AsemblAge>
-    <GenNumMethods>32</GenNumMethods>
-    <EDMA_DRV_Init>true</EDMA_DRV_Init>
-    <EDMA_DRV_Deinit>true</EDMA_DRV_Deinit>
-    <EDMA_DRV_ChannelInit>true</EDMA_DRV_ChannelInit>
-    <EDMA_DRV_ReleaseChannel>true</EDMA_DRV_ReleaseChannel>
-    <EDMA_DRV_StartChannel>true</EDMA_DRV_StartChannel>
-    <EDMA_DRV_StopChannel>true</EDMA_DRV_StopChannel>
-    <EDMA_DRV_InstallCallback>true</EDMA_DRV_InstallCallback>
-    <EDMA_DRV_GetChannelStatus>true</EDMA_DRV_GetChannelStatus>
-    <EDMA_DRV_PushConfigToReg>true</EDMA_DRV_PushConfigToReg>
-    <EDMA_DRV_PushConfigToSTCD>true</EDMA_DRV_PushConfigToSTCD>
-    <EDMA_DRV_ConfigSingleBlockTransfer>true</EDMA_DRV_ConfigSingleBlockTransfer>
-    <EDMA_DRV_ConfigLoopTransfer>true</EDMA_DRV_ConfigLoopTransfer>
-    <EDMA_DRV_ConfigScatterGatherTransfer>true</EDMA_DRV_ConfigScatterGatherTransfer>
-    <EDMA_DRV_ConfigMultiBlockTransfer>true</EDMA_DRV_ConfigMultiBlockTransfer>
-    <EDMA_DRV_CancelTransfer>true</EDMA_DRV_CancelTransfer>
-    <EDMA_DRV_SetChannelRequestAndTrigger>true</EDMA_DRV_SetChannelRequestAndTrigger>
-    <EDMA_DRV_ClearTCD>true</EDMA_DRV_ClearTCD>
-    <EDMA_DRV_SetSrcAddr>true</EDMA_DRV_SetSrcAddr>
-    <EDMA_DRV_SetSrcOffset>true</EDMA_DRV_SetSrcOffset>
-    <EDMA_DRV_SetSrcReadChunkSize>true</EDMA_DRV_SetSrcReadChunkSize>
-    <EDMA_DRV_SetDestAddr>true</EDMA_DRV_SetDestAddr>
-    <EDMA_DRV_SetDestOffset>true</EDMA_DRV_SetDestOffset>
-    <EDMA_DRV_SetDestWriteChunkSize>true</EDMA_DRV_SetDestWriteChunkSize>
-    <EDMA_DRV_SetMinorLoopBlockSize>true</EDMA_DRV_SetMinorLoopBlockSize>
-    <EDMA_DRV_SetMajorLoopIterationCount>true</EDMA_DRV_SetMajorLoopIterationCount>
-    <EDMA_DRV_GetRemainingMajorIterationsCount>true</EDMA_DRV_GetRemainingMajorIterationsCount>
-    <EDMA_DRV_SetScatterGatherLink>true</EDMA_DRV_SetScatterGatherLink>
-    <EDMA_DRV_DisableRequestsOnTransferComplete>true</EDMA_DRV_DisableRequestsOnTransferComplete>
-    <EDMA_DRV_SetSrcLastAddrAdjustment>true</EDMA_DRV_SetSrcLastAddrAdjustment>
-    <EDMA_DRV_SetDestLastAddrAdjustment>true</EDMA_DRV_SetDestLastAddrAdjustment>
-    <EDMA_DRV_ConfigureInterrupt>true</EDMA_DRV_ConfigureInterrupt>
-    <EDMA_DRV_TriggerSwRequest>true</EDMA_DRV_TriggerSwRequest>
-    <GenNumEvents>0</GenNumEvents>
-    <GenSmartUserChangesDetected_Header>false</GenSmartUserChangesDetected_Header>
-    <GenSmartUserChangesDetected_Code>false</GenSmartUserChangesDetected_Code>
-    <GenSmartUserChangesDetected_Asembl>false</GenSmartUserChangesDetected_Asembl>
-    <GenMethodPos>0</GenMethodPos>
-    <GenExtraFilesCount>6</GenExtraFilesCount>
-    <ExtraFile0>SDK\platform\drivers\inc\edma_driver.h</ExtraFile0>
-    <ExtraFile1>SDK\platform\drivers\src\edma\edma_irq.h</ExtraFile1>
-    <ExtraFile2>SDK\platform\drivers\src\edma\edma_hw_access.h</ExtraFile2>
-    <ExtraFile3>SDK\platform\drivers\src\edma\edma_irq.c</ExtraFile3>
-    <ExtraFile4>SDK\platform\drivers\src\edma\edma_hw_access.c</ExtraFile4>
-    <ExtraFile5>SDK\platform\drivers\src\edma\edma_driver.c</ExtraFile5>
-  </ComponentID_6>
-  <ComponentID_8>
-    <Generated>true</Generated>
-    <GenCompName>osif1</GenCompName>
-    <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
-    <GenDriverVersion>01.00</GenDriverVersion>
-    <GenEventModule />
-    <HeaderAge>-1</HeaderAge>
-    <CodeAge>-1</CodeAge>
-    <AsemblAge>-1</AsemblAge>
-    <GenNumMethods>10</GenNumMethods>
-    <OSIF_TimeDelay>true</OSIF_TimeDelay>
-    <OSIF_MutexLock>true</OSIF_MutexLock>
-    <OSIF_MutexUnlock>true</OSIF_MutexUnlock>
-    <OSIF_MutexCreate>true</OSIF_MutexCreate>
-    <OSIF_MutexDestroy>true</OSIF_MutexDestroy>
-    <OSIF_SemaWait>true</OSIF_SemaWait>
-    <OSIF_SemaPost>true</OSIF_SemaPost>
-    <OSIF_SemaCreate>true</OSIF_SemaCreate>
-    <OSIF_SemaDestroy>true</OSIF_SemaDestroy>
-    <OSIF_GetMilliseconds>true</OSIF_GetMilliseconds>
-    <GenNumEvents>0</GenNumEvents>
-    <GenSmartUserChangesDetected_Header>false</GenSmartUserChangesDetected_Header>
-    <GenSmartUserChangesDetected_Code>false</GenSmartUserChangesDetected_Code>
-    <GenSmartUserChangesDetected_Asembl>false</GenSmartUserChangesDetected_Asembl>
-    <GenMethodPos>0</GenMethodPos>
-    <GenExtraFilesCount>2</GenExtraFilesCount>
-    <ExtraFile0>SDK\rtos\osif\osif_baremetal.c</ExtraFile0>
-    <ExtraFile1>SDK\rtos\osif\osif.h</ExtraFile1>
-  </ComponentID_8>
-  <ComponentID_11>
-    <Generated>true</Generated>
-    <GenCompName>lpuart1</GenCompName>
-    <GenComponentVersion>SDK_S32K1xx_15</GenComponentVersion>
-    <GenDriverVersion>01.00</GenDriverVersion>
-    <GenEventModule />
-    <HeaderAge>1528472370</HeaderAge>
-    <CodeAge>1528472370</CodeAge>
-    <AsemblAge>-1</AsemblAge>
-    <GenNumMethods>19</GenNumMethods>
-    <LPUART_DRV_GetDefaultConfig>true</LPUART_DRV_GetDefaultConfig>
-    <LPUART_DRV_Init>true</LPUART_DRV_Init>
-    <LPUART_DRV_Deinit>true</LPUART_DRV_Deinit>
-    <LPUART_DRV_InstallRxCallback>true</LPUART_DRV_InstallRxCallback>
-    <LPUART_DRV_InstallTxCallback>true</LPUART_DRV_InstallTxCallback>
-    <LPUART_DRV_SendDataBlocking>true</LPUART_DRV_SendDataBlocking>
-    <LPUART_DRV_SendDataPolling>true</LPUART_DRV_SendDataPolling>
-    <LPUART_DRV_SendData>true</LPUART_DRV_SendData>
-    <LPUART_DRV_GetTransmitStatus>true</LPUART_DRV_GetTransmitStatus>
-    <LPUART_DRV_AbortSendingData>true</LPUART_DRV_AbortSendingData>
-    <LPUART_DRV_ReceiveDataBlocking>true</LPUART_DRV_ReceiveDataBlocking>
-    <LPUART_DRV_ReceiveDataPolling>true</LPUART_DRV_ReceiveDataPolling>
-    <LPUART_DRV_ReceiveData>true</LPUART_DRV_ReceiveData>
-    <LPUART_DRV_GetReceiveStatus>true</LPUART_DRV_GetReceiveStatus>
-    <LPUART_DRV_AbortReceivingData>true</LPUART_DRV_AbortReceivingData>
-    <LPUART_DRV_SetBaudRate>true</LPUART_DRV_SetBaudRate>
-    <LPUART_DRV_GetBaudRate>true</LPUART_DRV_GetBaudRate>
-    <LPUART_DRV_SetTxBuffer>true</LPUART_DRV_SetTxBuffer>
-    <LPUART_DRV_SetRxBuffer>true</LPUART_DRV_SetRxBuffer>
-    <GenNumEvents>0</GenNumEvents>
-    <GenSmartUserChangesDetected_Header>false</GenSmartUserChangesDetected_Header>
-    <GenSmartUserChangesDetected_Code>false</GenSmartUserChangesDetected_Code>
-    <GenSmartUserChangesDetected_Asembl>false</GenSmartUserChangesDetected_Asembl>
-    <GenMethodPos>0</GenMethodPos>
-    <GenExtraFilesCount>6</GenExtraFilesCount>
-    <ExtraFile0>SDK\platform\drivers\inc\lpuart_driver.h</ExtraFile0>
-    <ExtraFile1>SDK\platform\drivers\src\lpuart\lpuart_irq.h</ExtraFile1>
-    <ExtraFile2>SDK\platform\drivers\src\lpuart\lpuart_irq.c</ExtraFile2>
-    <ExtraFile3>SDK\platform\drivers\src\lpuart\lpuart_driver.c</ExtraFile3>
-    <ExtraFile4>SDK\platform\drivers\src\lpuart\lpuart_hw_access.h</ExtraFile4>
-    <ExtraFile5>SDK\platform\drivers\src\lpuart\lpuart_hw_access.c</ExtraFile5>
   </ComponentID_11>
   <UsedSrcFiles>
     <SrcFile0>Drivers\interrupt_manager.src=-1</SrcFile0>
@@ -810,39 +998,45 @@
     <SrcFile13>Drivers\S32K\S32K144_SDK01\StaticSdk_S32K.prg=1316652646</SrcFile13>
     <SrcFile14>Drivers\PinSettings.src=-1</SrcFile14>
     <SrcFile15>Drivers\Common\PinSettingsAbstract.inc=-1</SrcFile15>
-    <SrcFile16>Drivers\S32K\HAL_Port_Bridge_V2.prg=1316652646</SrcFile16>
-    <SrcFile17>Drivers\S32K\S32K144_SDK01\lpuart_code.drv=-1</SrcFile17>
-    <SrcFile18>Drivers\Common\InitReg32Block.prg=1316652645</SrcFile18>
-    <SrcFile19>Drivers\S32K\StaticSdk_S32K_V4.drv=1316652646</SrcFile19>
-    <SrcFile20>Drivers\Common\ToolChain_Settings.prg=1316652645</SrcFile20>
-    <SrcFile21>Drivers\S32_SDK_DMA_16CH\edma.drv=-1</SrcFile21>
-    <SrcFile22>Drivers\Common\HeaderFreescale.h=1316652645</SrcFile22>
-    <SrcFile23>Drivers\Common\EBGNSupport\TimingLib.prg=1316652646</SrcFile23>
-    <SrcFile24>Drivers\S32K\S32_SDK_S32K\clock_manager.drv=-1</SrcFile24>
-    <SrcFile25>Drivers\Common\Header.h=1316652645</SrcFile25>
-    <SrcFile26>Drivers\sw\RTOSAdaptor\Common_RTOSAdaptor.prg=1345388843</SrcFile26>
-    <SrcFile27>Drivers\Common\Header.c=1316652645</SrcFile27>
-    <SrcFile28>Drivers\osif.src=-1</SrcFile28>
-    <SrcFile29>Drivers\sw\RTOSAdaptor\Default_RTOSAdaptor.prg=1345388843</SrcFile29>
-    <SrcFile30>Drivers\Common\WriteBlock_NotRst.prg=1316652645</SrcFile30>
-    <SrcFile31>Drivers\Common\lpuartAbstract.inc=-1</SrcFile31>
-    <SrcFile32>Drivers\S32_SDK_DMA_16CH\edma_code.drv=-1</SrcFile32>
-    <SrcFile33>Drivers\S32K\S32K144_SDK01\interrupt_manager.drv=1316652646</SrcFile33>
-    <SrcFile34>Drivers\S32K\S32K144_SDK01\lpuart.drv=-1</SrcFile34>
-    <SrcFile35>Drivers\Common\InitRegBlock.prg=1316652645</SrcFile35>
-    <SrcFile36>Drivers\lpuart.src=-1</SrcFile36>
-    <SrcFile37>Drivers\PEx_S32K.src=1316652645</SrcFile37>
-    <SrcFile38>Drivers\Common\Static_SupportSubroutines.prg=1316652645</SrcFile38>
-    <SrcFile39>Drivers\S32K\S32_SDK_S32K\clock_manager_code.drv=-1</SrcFile39>
-    <SrcFile40>Drivers\edma.src=-1</SrcFile40>
-    <SrcFile41>Drivers\Common\S32KAbstract.inc=1316652645</SrcFile41>
-    <SrcFile42>Drivers\S32K\S32_SDK_S32K14x\flexcan.drv=-1</SrcFile42>
-    <SrcFile43>Drivers\flexcan.src=-1</SrcFile43>
-    <SrcFile44>Drivers\Common\HeaderCopyright.inc=1316652645</SrcFile44>
-    <SrcFile45>Drivers\S32K\StaticSdk_S32K.drv=1316652646</SrcFile45>
-    <SrcFile46>Drivers\GlobalConfigFiles.drv=1316652645</SrcFile46>
-    <SrcFile47>Drivers\Common\Header.end=1316652645</SrcFile47>
-    <SrcFile48>Drivers\clock_manager.src=-1</SrcFile48>
+    <SrcFile16>Drivers\S32K\S32K144_SDK01\lptmr.drv=-1</SrcFile16>
+    <SrcFile17>Drivers\S32K\HAL_Port_Bridge_V2.prg=1316652646</SrcFile17>
+    <SrcFile18>Drivers\S32K\S32K144_SDK01\lpuart_code.drv=-1</SrcFile18>
+    <SrcFile19>Drivers\Common\InitReg32Block.prg=1316652645</SrcFile19>
+    <SrcFile20>Drivers\S32K\StaticSdk_S32K_V4.drv=1316652646</SrcFile20>
+    <SrcFile21>Drivers\Common\ToolChain_Settings.prg=1316652645</SrcFile21>
+    <SrcFile22>Drivers\S32_SDK_DMA_16CH\edma.drv=-1</SrcFile22>
+    <SrcFile23>Drivers\Common\HeaderFreescale.h=1316652645</SrcFile23>
+    <SrcFile24>Drivers\Common\EBGNSupport\TimingLib.prg=1316652646</SrcFile24>
+    <SrcFile25>Drivers\S32K\S32_SDK_S32K\clock_manager.drv=-1</SrcFile25>
+    <SrcFile26>Drivers\S32K\S32K144_SDK01\lptmr_code.drv=-1</SrcFile26>
+    <SrcFile27>Drivers\Common\Header.h=1316652645</SrcFile27>
+    <SrcFile28>Drivers\sw\RTOSAdaptor\Common_RTOSAdaptor.prg=1345388843</SrcFile28>
+    <SrcFile29>Drivers\Common\Header.c=1316652645</SrcFile29>
+    <SrcFile30>Drivers\osif.src=-1</SrcFile30>
+    <SrcFile31>Drivers\sw\RTOSAdaptor\Default_RTOSAdaptor.prg=1345388843</SrcFile31>
+    <SrcFile32>Drivers\S32K\S32_SDK\lin.drv=-1</SrcFile32>
+    <SrcFile33>Drivers\Common\WriteBlock_NotRst.prg=1316652645</SrcFile33>
+    <SrcFile34>Drivers\lptmr.src=-1</SrcFile34>
+    <SrcFile35>Drivers\Common\lpuartAbstract.inc=-1</SrcFile35>
+    <SrcFile36>Drivers\S32_SDK_DMA_16CH\edma_code.drv=-1</SrcFile36>
+    <SrcFile37>Drivers\S32K\S32K144_SDK01\interrupt_manager.drv=1316652646</SrcFile37>
+    <SrcFile38>Drivers\S32K\S32K144_SDK01\lpuart.drv=-1</SrcFile38>
+    <SrcFile39>Drivers\Common\InitRegBlock.prg=1316652645</SrcFile39>
+    <SrcFile40>Drivers\lpuart.src=-1</SrcFile40>
+    <SrcFile41>Drivers\lin.src=-1</SrcFile41>
+    <SrcFile42>Drivers\PEx_S32K.src=1316652645</SrcFile42>
+    <SrcFile43>Drivers\Common\Static_SupportSubroutines.prg=1316652645</SrcFile43>
+    <SrcFile44>Drivers\S32K\S32_SDK_S32K\clock_manager_code.drv=-1</SrcFile44>
+    <SrcFile45>Drivers\edma.src=-1</SrcFile45>
+    <SrcFile46>Drivers\Common\S32KAbstract.inc=1316652645</SrcFile46>
+    <SrcFile47>Drivers\S32K\S32_SDK\lin_code.drv=-1</SrcFile47>
+    <SrcFile48>Drivers\S32K\S32_SDK_S32K14x\flexcan.drv=-1</SrcFile48>
+    <SrcFile49>Drivers\flexcan.src=-1</SrcFile49>
+    <SrcFile50>Drivers\Common\HeaderCopyright.inc=1316652645</SrcFile50>
+    <SrcFile51>Drivers\S32K\StaticSdk_S32K.drv=1316652646</SrcFile51>
+    <SrcFile52>Drivers\GlobalConfigFiles.drv=1316652645</SrcFile52>
+    <SrcFile53>Drivers\Common\Header.end=1316652645</SrcFile53>
+    <SrcFile54>Drivers\clock_manager.src=-1</SrcFile54>
   </UsedSrcFiles>
 </GenerationInfo_G_C>
 

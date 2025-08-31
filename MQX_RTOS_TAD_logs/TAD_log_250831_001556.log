@@ -1,0 +1,629 @@
+(17:31:10.556) INFO: [TadState] TAD state init (NONE)
+(17:42:50.169) INFO: [TadModel] DSF session ID 0 has started
+(17:42:58.098) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:43:01.677) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:43:01.705) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:43:01.708) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Suspended, SIGNAL)
+(17:43:08.649) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Resumed, USER_REQUEST)
+(17:43:11.396) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Suspended, SIGNAL)
+(17:51:32.959) INFO: [TadModel] DSF session ID 1 has started
+(17:51:35.564) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:51:38.983) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:51:39.010) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:51:39.011) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:51:39.014) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:51:39.529) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:51:39.529) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:51:39.530) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:51:39.530) INFO: [TadModel$3] Loading of TAD Global Status took 510 ms
+(17:51:39.530) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:51:42.439) INFO: [TadModel] DSF session ID 1 has ended
+(17:52:22.640) INFO: [TadModel] DSF session ID 2 has started
+(17:52:26.111) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:52:29.482) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:52:29.508) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:52:29.509) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:52:29.513) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:52:30.021) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:52:30.021) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:52:30.021) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:52:30.021) INFO: [TadModel$3] Loading of TAD Global Status took 506 ms
+(17:52:30.021) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:52:31.276) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:52:31.304) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:52:31.818) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:52:31.818) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:52:31.818) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:52:31.818) INFO: [TadModel$3] Loading of TAD Global Status took 512 ms
+(17:52:31.818) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:52:40.581) INFO: [TadModel] DSF session ID 2 has ended
+(17:53:17.658) INFO: [TadModel] DSF session ID 3 has started
+(17:53:20.242) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:53:22.304) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:53:22.331) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:53:22.331) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:53:22.334) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:53:22.851) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:53:22.851) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:53:22.851) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:53:22.852) INFO: [TadModel$3] Loading of TAD Global Status took 516 ms
+(17:53:22.852) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:53:23.751) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:53:23.781) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:53:24.291) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:53:24.291) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:53:24.291) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:53:24.291) INFO: [TadModel$3] Loading of TAD Global Status took 510 ms
+(17:53:24.291) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:54:15.119) INFO: [TadModel] DSF session ID 3 has ended
+(17:54:27.068) INFO: [TadModel] DSF session ID 4 has started
+(17:54:29.668) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:54:32.998) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:54:33.025) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:54:33.025) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:54:33.028) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:54:33.535) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:54:33.535) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:54:33.535) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:54:33.535) INFO: [TadModel$3] Loading of TAD Global Status took 505 ms
+(17:54:33.536) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:54:34.216) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:54:38.215) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:54:38.727) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:54:38.727) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:54:38.727) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:54:38.727) INFO: [TadModel$3] Loading of TAD Global Status took 510 ms
+(17:54:38.727) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:54:39.844) INFO: [TadModel] DSF session ID 4 has ended
+(17:56:45.166) INFO: [TadModel] DSF session ID 5 has started
+(17:56:47.895) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:56:51.321) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:56:51.348) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:56:51.349) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:56:51.351) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:56:51.866) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:56:51.867) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:56:51.867) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:56:51.867) INFO: [TadModel$3] Loading of TAD Global Status took 513 ms
+(17:56:51.867) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:56:52.591) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:56:53.869) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:56:54.386) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:56:54.387) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:56:54.387) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:56:54.387) INFO: [TadModel$3] Loading of TAD Global Status took 516 ms
+(17:56:54.387) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:56:55.513) INFO: [TadModel] DSF session ID 5 has ended
+(17:59:02.808) INFO: [TadModel] DSF session ID 6 has started
+(17:59:05.475) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:59:07.507) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:59:07.533) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:59:07.534) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:59:07.538) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:59:08.048) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:59:08.048) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:59:08.048) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:59:08.048) INFO: [TadModel$3] Loading of TAD Global Status took 508 ms
+(17:59:08.048) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:59:08.824) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:59:08.850) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:59:09.359) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:59:09.359) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:59:09.359) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:59:09.359) INFO: [TadModel$3] Loading of TAD Global Status took 507 ms
+(17:59:09.359) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:59:20.379) INFO: [TadModel] DSF session ID 6 has ended
+(17:59:25.072) INFO: [TadModel] DSF session ID 7 has started
+(17:59:27.768) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:59:29.840) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:59:29.864) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:59:29.868) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:59:29.870) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:59:30.378) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:59:30.378) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:59:30.378) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:59:30.378) INFO: [TadModel$3] Loading of TAD Global Status took 506 ms
+(17:59:30.378) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:59:34.464) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:59:34.493) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:59:35.008) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:59:35.008) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:59:35.008) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:59:35.008) INFO: [TadModel$3] Loading of TAD Global Status took 513 ms
+(17:59:35.008) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:59:46.409) INFO: [TadModel] DSF session ID 7 has ended
+(17:59:50.291) INFO: [TadModel] DSF session ID 8 has started
+(17:59:52.867) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(17:59:54.911) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(17:59:54.937) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(17:59:54.939) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:59:54.942) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:59:55.451) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:59:55.451) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:59:55.451) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:59:55.451) INFO: [TadModel$3] Loading of TAD Global Status took 506 ms
+(17:59:55.451) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:59:56.336) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(17:59:57.956) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(17:59:58.472) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(17:59:58.472) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(17:59:58.472) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(17:59:58.472) INFO: [TadModel$3] Loading of TAD Global Status took 514 ms
+(17:59:58.472) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(17:59:59.597) INFO: [TadModel] DSF session ID 8 has ended
+(18:12:06.474) INFO: [TadModel] DSF session ID 9 has started
+(18:12:09.268) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(18:12:12.681) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(18:12:12.708) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(18:12:12.709) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:12:12.713) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:12:13.225) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:12:13.226) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:12:13.226) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:12:13.226) INFO: [TadModel$3] Loading of TAD Global Status took 511 ms
+(18:12:13.226) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:12:15.328) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:12:16.674) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:12:17.191) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:12:17.191) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:12:17.191) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:12:17.191) INFO: [TadModel$3] Loading of TAD Global Status took 509 ms
+(18:12:17.191) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:12:18.323) INFO: [TadModel] DSF session ID 9 has ended
+(18:22:46.223) INFO: [TadModel] DSF session ID 10 has started
+(18:22:48.839) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(18:22:52.229) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(18:22:52.260) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(18:22:52.263) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:22:52.264) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:22:52.776) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:22:52.776) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:22:52.776) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:22:52.776) INFO: [TadModel$3] Loading of TAD Global Status took 512 ms
+(18:22:52.776) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:22:54.767) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:22:55.806) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:22:56.316) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:22:56.316) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:22:56.316) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:22:56.316) INFO: [TadModel$3] Loading of TAD Global Status took 508 ms
+(18:22:56.316) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:22:57.442) INFO: [TadModel] DSF session ID 10 has ended
+(18:23:51.344) INFO: [TadModel] DSF session ID 11 has started
+(18:23:56.310) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(18:23:59.668) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(18:23:59.693) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(18:23:59.693) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:23:59.697) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:24:00.203) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:24:00.203) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:24:00.203) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:24:00.203) INFO: [TadModel$3] Loading of TAD Global Status took 503 ms
+(18:24:00.203) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:24:01.283) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:24:02.757) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:24:03.262) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:24:03.262) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:24:03.263) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:24:03.263) INFO: [TadModel$3] Loading of TAD Global Status took 504 ms
+(18:24:03.263) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:24:04.423) INFO: [TadModel] DSF session ID 11 has ended
+(18:34:36.687) INFO: [TadModel] DSF session ID 12 has started
+(18:34:47.751) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(18:34:50.984) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(18:34:51.011) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(18:34:51.011) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:34:51.015) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:34:51.519) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:34:51.519) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:34:51.519) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:34:51.519) INFO: [TadModel$3] Loading of TAD Global Status took 502 ms
+(18:34:51.519) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:34:55.929) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:34:57.469) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:34:57.981) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:34:57.981) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:34:57.981) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:34:57.981) INFO: [TadModel$3] Loading of TAD Global Status took 510 ms
+(18:34:57.981) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:34:59.111) INFO: [TadModel] DSF session ID 12 has ended
+(18:41:35.658) INFO: [TadModel] DSF session ID 13 has started
+(18:41:38.304) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(18:41:41.495) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(18:41:41.518) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(18:41:41.523) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:41:41.527) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:41:42.057) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:41:42.057) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:41:42.057) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:41:42.057) INFO: [TadModel$3] Loading of TAD Global Status took 528 ms
+(18:41:42.057) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:41:43.324) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:41:50.596) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:41:51.108) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:41:51.108) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:41:51.108) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:41:51.108) INFO: [TadModel$3] Loading of TAD Global Status took 510 ms
+(18:41:51.108) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:41:52.248) INFO: [TadModel] DSF session ID 13 has ended
+(18:48:15.310) INFO: [TadModel] DSF session ID 14 has started
+(18:48:17.993) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(18:48:21.173) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(18:48:21.196) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(18:48:21.196) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:48:21.200) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:48:21.734) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:48:21.734) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:48:21.734) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:48:21.734) INFO: [TadModel$3] Loading of TAD Global Status took 534 ms
+(18:48:21.734) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:48:23.975) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:49:37.623) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:49:38.130) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:49:38.130) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:49:38.130) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:49:38.130) INFO: [TadModel$3] Loading of TAD Global Status took 504 ms
+(18:49:38.130) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:49:39.257) INFO: [TadModel] DSF session ID 14 has ended
+(18:52:19.466) INFO: [TadModel] DSF session ID 15 has started
+(18:52:22.104) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(18:52:25.284) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(18:52:25.311) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(18:52:25.311) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:52:25.315) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:52:25.822) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:52:25.822) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:52:25.822) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:52:25.823) INFO: [TadModel$3] Loading of TAD Global Status took 504 ms
+(18:52:25.823) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:52:26.865) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:52:28.093) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:52:28.600) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:52:28.600) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:52:28.600) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:52:28.600) INFO: [TadModel$3] Loading of TAD Global Status took 504 ms
+(18:52:28.601) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:52:29.718) INFO: [TadModel] DSF session ID 15 has ended
+(18:54:58.078) INFO: [TadModel] DSF session ID 16 has started
+(18:55:00.718) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(18:55:03.855) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(18:55:03.881) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(18:55:03.882) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:55:03.886) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:55:04.404) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:55:04.404) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:55:04.404) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:55:04.404) INFO: [TadModel$3] Loading of TAD Global Status took 516 ms
+(18:55:04.404) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:55:06.059) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(18:55:07.378) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(18:55:07.894) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(18:55:07.894) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(18:55:07.894) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(18:55:07.895) INFO: [TadModel$3] Loading of TAD Global Status took 514 ms
+(18:55:07.895) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(18:55:09.025) INFO: [TadModel] DSF session ID 16 has ended
+(19:07:23.571) INFO: [TadModel] DSF session ID 17 has started
+(19:07:26.281) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(19:07:29.664) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(19:07:29.690) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(19:07:29.691) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(19:07:29.695) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(19:07:30.210) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(19:07:30.210) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(19:07:30.210) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(19:07:30.210) INFO: [TadModel$3] Loading of TAD Global Status took 511 ms
+(19:07:30.210) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(19:07:31.533) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(19:07:33.397) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(19:07:33.906) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(19:07:33.906) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(19:07:33.906) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(19:07:33.906) INFO: [TadModel$3] Loading of TAD Global Status took 509 ms
+(19:07:33.906) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(19:07:35.026) INFO: [TadModel] DSF session ID 17 has ended
+(19:11:41.828) INFO: [TadModel] DSF session ID 18 has started
+(19:11:47.122) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(19:11:50.501) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(19:11:50.528) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(19:11:50.529) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(19:11:50.532) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(19:11:51.041) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(19:11:51.041) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(19:11:51.041) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(19:11:51.041) INFO: [TadModel$3] Loading of TAD Global Status took 506 ms
+(19:11:51.041) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(19:11:51.710) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(19:11:52.770) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(19:11:53.281) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(19:11:53.281) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(19:11:53.281) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(19:11:53.281) INFO: [TadModel$3] Loading of TAD Global Status took 509 ms
+(19:11:53.281) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(19:11:54.403) INFO: [TadModel] DSF session ID 18 has ended
+(19:15:56.497) INFO: [TadModel] DSF session ID 19 has started
+(19:15:59.123) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(19:16:02.511) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(19:16:02.537) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(19:16:02.538) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(19:16:02.543) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(19:16:03.062) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(19:16:03.062) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(19:16:03.062) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(19:16:03.062) INFO: [TadModel$3] Loading of TAD Global Status took 516 ms
+(19:16:03.063) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(19:16:06.867) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(19:16:08.802) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(19:16:09.312) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(19:16:09.312) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(19:16:09.312) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(19:16:09.312) INFO: [TadModel$3] Loading of TAD Global Status took 509 ms
+(19:16:09.312) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(19:16:10.422) INFO: [TadModel] DSF session ID 19 has ended
+(19:22:13.562) INFO: [TadModel] DSF session ID 20 has started
+(19:22:16.200) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(19:22:19.377) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(19:22:19.404) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(19:22:19.405) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(19:22:19.409) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(19:22:19.923) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(19:22:19.923) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(19:22:19.923) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(19:22:19.923) INFO: [TadModel$3] Loading of TAD Global Status took 512 ms
+(19:22:19.923) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(19:22:23.188) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(19:22:24.094) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(19:22:24.613) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(19:22:24.613) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(19:22:24.613) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(19:22:24.613) INFO: [TadModel$3] Loading of TAD Global Status took 516 ms
+(19:22:24.613) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(19:22:25.733) INFO: [TadModel] DSF session ID 20 has ended
+(20:16:50.177) INFO: [TadModel] DSF session ID 21 has started
+(20:16:53.621) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(20:16:55.835) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(20:16:55.867) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(20:16:55.869) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(20:16:55.873) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(20:16:56.381) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(20:16:56.381) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(20:16:56.381) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(20:16:56.381) INFO: [TadModel$3] Loading of TAD Global Status took 502 ms
+(20:16:56.383) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(20:17:15.787) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(20:17:17.233) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(20:17:17.740) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(20:17:17.741) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(20:17:17.741) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(20:17:17.741) INFO: [TadModel$3] Loading of TAD Global Status took 505 ms
+(20:17:17.741) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(20:17:19.044) INFO: [TadModel] DSF session ID 21 has ended
+(20:44:34.659) INFO: [TadModel] DSF session ID 22 has started
+(20:44:38.200) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(20:44:41.476) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(20:44:41.505) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(20:44:41.505) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(20:44:41.510) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(20:44:42.019) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(20:44:42.019) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(20:44:42.019) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(20:44:42.019) INFO: [TadModel$3] Loading of TAD Global Status took 505 ms
+(20:44:42.019) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(20:44:46.898) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(20:44:48.427) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(20:44:48.942) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(20:44:48.943) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(20:44:48.943) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(20:44:48.943) INFO: [TadModel$3] Loading of TAD Global Status took 513 ms
+(20:44:48.943) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(20:44:50.135) INFO: [TadModel] DSF session ID 22 has ended
+(20:48:37.894) INFO: [TadModel] DSF session ID 23 has started
+(20:48:53.563) INFO: [TadModel] DSF session ID 23 has ended
+(20:49:02.128) INFO: [TadModel] DSF session ID 24 has started
+(20:49:05.583) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(20:49:08.855) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(20:49:08.895) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(20:49:08.899) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(20:49:08.900) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(20:49:09.426) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(20:49:09.426) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(20:49:09.426) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(20:49:09.426) INFO: [TadModel$3] Loading of TAD Global Status took 519 ms
+(20:49:09.427) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(20:49:11.814) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(20:49:13.435) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(20:49:13.950) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(20:49:13.951) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(20:49:13.951) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(20:49:13.951) INFO: [TadModel$3] Loading of TAD Global Status took 513 ms
+(20:49:13.951) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(20:49:15.129) INFO: [TadModel] DSF session ID 24 has ended
+(21:23:18.368) INFO: [TadModel] DSF session ID 25 has started
+(21:23:24.553) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(21:23:27.793) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(21:23:27.821) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(21:23:27.821) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(21:23:27.826) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(21:23:28.335) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(21:23:28.335) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(21:23:28.335) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(21:23:28.335) INFO: [TadModel$3] Loading of TAD Global Status took 505 ms
+(21:23:28.336) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(21:23:31.074) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(21:23:32.456) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(21:23:32.966) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(21:23:32.966) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(21:23:32.966) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(21:23:32.966) INFO: [TadModel$3] Loading of TAD Global Status took 505 ms
+(21:23:32.966) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(21:23:34.161) INFO: [TadModel] DSF session ID 25 has ended
+(21:30:55.866) INFO: [TadModel] DSF session ID 26 has started
+(21:30:59.411) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(21:31:02.916) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(21:31:02.944) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(21:31:02.946) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(21:31:02.951) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(21:31:03.456) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(21:31:03.456) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(21:31:03.456) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(21:31:03.456) INFO: [TadModel$3] Loading of TAD Global Status took 501 ms
+(21:31:03.456) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(21:31:06.969) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(21:31:08.428) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(21:31:08.933) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(21:31:08.934) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(21:31:08.934) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(21:31:08.934) INFO: [TadModel$3] Loading of TAD Global Status took 503 ms
+(21:31:08.934) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(21:31:10.126) INFO: [TadModel] DSF session ID 26 has ended
+(21:41:18.173) INFO: [TadModel] DSF session ID 27 has started
+(21:41:21.898) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(21:41:25.252) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(21:41:25.281) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(21:41:25.284) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(21:41:25.288) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(21:41:25.794) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(21:41:25.794) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(21:41:25.794) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(21:41:25.794) INFO: [TadModel$3] Loading of TAD Global Status took 500 ms
+(21:41:25.794) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(21:41:31.080) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(21:41:32.949) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(21:41:33.462) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(21:41:33.462) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(21:41:33.462) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(21:41:33.462) INFO: [TadModel$3] Loading of TAD Global Status took 513 ms
+(21:41:33.462) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(21:41:34.665) INFO: [TadModel] DSF session ID 27 has ended
+(21:52:46.111) INFO: [TadModel] DSF session ID 28 has started
+(21:52:49.898) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(21:52:53.458) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(21:52:53.480) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(21:52:53.484) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(21:52:53.486) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(21:52:53.995) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(21:52:53.996) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(21:52:53.996) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(21:52:53.996) INFO: [TadModel$3] Loading of TAD Global Status took 504 ms
+(21:52:53.996) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(21:52:56.671) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(21:52:58.213) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(21:52:58.734) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(21:52:58.734) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(21:52:58.734) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(21:52:58.735) INFO: [TadModel$3] Loading of TAD Global Status took 516 ms
+(21:52:58.735) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(21:52:59.929) INFO: [TadModel] DSF session ID 28 has ended
+(23:43:53.895) INFO: [TadModel] DSF session ID 29 has started
+(23:44:06.059) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(23:44:09.665) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(23:44:09.694) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(23:44:09.696) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(23:44:09.700) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(23:44:10.215) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(23:44:10.215) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(23:44:10.215) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(23:44:10.215) INFO: [TadModel$3] Loading of TAD Global Status took 507 ms
+(23:44:10.216) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(23:44:14.453) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(23:44:15.837) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(23:44:16.344) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(23:44:16.345) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(23:44:16.345) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(23:44:16.345) INFO: [TadModel$3] Loading of TAD Global Status took 504 ms
+(23:44:16.345) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(23:44:17.548) INFO: [TadModel] DSF session ID 29 has ended
+(23:48:23.534) INFO: [TadModel] DSF session ID 30 has started
+(23:48:55.198) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(23:48:57.440) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(23:48:57.471) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(23:48:57.473) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(23:48:57.479) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(23:48:57.990) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(23:48:57.990) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(23:48:57.990) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(23:48:57.991) INFO: [TadModel$3] Loading of TAD Global Status took 507 ms
+(23:48:57.991) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(23:49:01.675) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(23:49:02.821) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(23:49:03.338) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(23:49:03.338) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(23:49:03.338) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(23:49:03.338) INFO: [TadModel$3] Loading of TAD Global Status took 512 ms
+(23:49:03.339) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(23:49:04.545) INFO: [TadModel] DSF session ID 30 has ended
+(23:59:05.516) INFO: [TadModel] DSF session ID 31 has started
+(23:59:09.525) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(23:59:12.905) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(23:59:12.934) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(23:59:12.936) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(23:59:12.941) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(23:59:13.459) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(23:59:13.459) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(23:59:13.459) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(23:59:13.459) INFO: [TadModel$3] Loading of TAD Global Status took 513 ms
+(23:59:13.459) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(23:59:18.161) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(23:59:20.540) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(23:59:21.054) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(23:59:21.054) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(23:59:21.054) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(23:59:21.054) INFO: [TadModel$3] Loading of TAD Global Status took 510 ms
+(23:59:21.054) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(23:59:22.228) INFO: [TadModel] DSF session ID 31 has ended
+(00:02:28.099) INFO: [TadModel] DSF session ID 32 has started
+(00:02:31.992) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(00:02:35.363) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(00:02:35.391) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(00:02:35.394) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(00:02:35.397) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(00:02:35.909) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(00:02:35.909) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(00:02:35.909) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(00:02:35.911) INFO: [TadModel$3] Loading of TAD Global Status took 508 ms
+(00:02:35.911) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(00:02:36.787) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(00:02:37.672) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(00:02:38.190) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(00:02:38.190) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(00:02:38.191) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(00:02:38.191) INFO: [TadModel$3] Loading of TAD Global Status took 511 ms
+(00:02:38.191) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(00:02:39.393) INFO: [TadModel] DSF session ID 32 has ended
+(00:06:44.083) INFO: [TadModel] DSF session ID 33 has started
+(00:06:48.107) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(00:06:51.455) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(00:06:51.464) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(00:06:51.466) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(00:06:51.471) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(00:06:51.976) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(00:06:51.976) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(00:06:51.976) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(00:06:51.976) INFO: [TadModel$3] Loading of TAD Global Status took 501 ms
+(00:06:51.976) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(00:06:53.962) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(00:06:55.664) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(00:06:56.181) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(00:06:56.181) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(00:06:56.181) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(00:06:56.181) INFO: [TadModel$3] Loading of TAD Global Status took 514 ms
+(00:06:56.181) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(00:06:57.401) INFO: [TadModel] DSF session ID 33 has ended
+(00:15:46.015) INFO: [TadModel] DSF session ID 34 has started
+(00:15:48.779) INFO: [TadState] TAD state changed from DEBUG_STARTED to DEBUG_INIT_0 (Suspended, USER_REQUEST)
+(00:15:51.964) INFO: [TadState] TAD state changed from DEBUG_INIT_0 to DEBUG_INIT_1 (Resumed, USER_REQUEST)
+(00:15:51.990) INFO: [TadState] TAD state changed from DEBUG_INIT_1 to DEBUG_SUSPENDED (Suspended, BREAKPOINT)
+(00:15:51.991) INFO: [TadState] TAD state changed from DEBUG_SUSPENDED to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(00:15:51.995) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(00:15:52.507) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(00:15:52.507) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(00:15:52.507) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(00:15:52.507) INFO: [TadModel$3] Loading of TAD Global Status took 509 ms
+(00:15:52.508) INFO: [TadGlobalStatusController] TAD global status data is ready!
+(00:15:53.675) INFO: [TadState] TAD state changed from READY to DEBUG_RESUMED (Resumed, USER_REQUEST)
+(00:15:54.876) INFO: [TadState] TAD state changed from DEBUG_RESUMED to READY (Suspended, SIGNAL)
+(00:15:55.393) ReadingException: com.freescale.mqx.gdb.tad.model.globalstatus.TadGlobalStatusFactory.isMqxDataValid() at 60.line "readLongVariableSafely(_mqx_kernel_data)"
+(00:15:55.393) ERROR: [TadGlobalStatusFactory] Kernel Data NOT valid (pointer: 0x0000)
+(00:15:55.393) ERROR: [TadGlobalStatusFactory] MQX data not valid!
+(00:15:55.393) INFO: [TadModel$3] Loading of TAD Global Status took 514 ms
+(00:15:55.393) INFO: [TadGlobalStatusController] TAD global status data is ready!

@@ -7,7 +7,7 @@
 **     Version     : Component 1.2.0, Driver 1.4, CPU db: 3.00.000
 **     Repository  : SDK_S32K1xx_15
 **     Compiler    : GNU C Compiler
-**     Date/Time   : 2025-08-29, 16:38, # CodeGen: 16
+**     Date/Time   : 2025-08-30, 18:10, # CodeGen: 1
 **     Abstract    :
 **
 **     Settings    :
@@ -314,10 +314,10 @@
 **                  Direction                              : Input
 **                  Pin 13                                 : PTC13
 **                  Direction                              : Input
-**                  Pin 14                                 : PTC14
-**                  Direction                              : Input
-**                  Pin 15                                 : <Automatic>
+**                  Pin 14                                 : <Automatic>
 **                  Direction                              : <Automatic>
+**                  Pin 15                                 : PTC15
+**                  Direction                              : Input
 **                  Pin 16                                 : <Automatic>
 **                  Direction                              : <Automatic>
 **                  Pin 17                                 : <Automatic>
@@ -354,10 +354,10 @@
 **                  Direction                              : <Automatic>
 **                  Pin 14                                 : <Automatic>
 **                  Direction                              : <Automatic>
-**                  Pin 15                                 : PTD15
-**                  Direction                              : Output
-**                  Pin 16                                 : PTD16
-**                  Direction                              : Output
+**                  Pin 15                                 : <Automatic>
+**                  Direction                              : <Automatic>
+**                  Pin 16                                 : <Automatic>
+**                  Direction                              : <Automatic>
 **                  Pin 17                                 : <Automatic>
 **                  Direction                              : <Automatic>
 **                Custom name                              : PTE
@@ -380,8 +380,8 @@
 **                  Direction                              : <Automatic>
 **                  Pin 8                                  : <Automatic>
 **                  Direction                              : <Automatic>
-**                  Pin 9                                  : <Automatic>
-**                  Direction                              : <Automatic>
+**                  Pin 9                                  : PTE9
+**                  Direction                              : Output
 **                  Pin 10                                 : <Automatic>
 **                  Direction                              : <Automatic>
 **                  Pin 11                                 : <Automatic>
@@ -488,8 +488,8 @@
 **                LPUART2                                  : 
 **                  Clear to Send                          : <Automatic>
 **                  Request to Send                        : <Automatic>
-**                  Receive Data                           : <Automatic>
-**                  Transmit Data                          : <Automatic>
+**                  Receive Data                           : PTD6
+**                  Transmit Data                          : PTD7
 **                  Direction                              : Output
 **              Peripheral Type MCM                        : 
 **                Custom name                              : MCM
@@ -979,7 +979,7 @@
 **              Pin 45: PTC15                              : 
 **                Custom name, Signal name                 : PTC15
 **                Interrupt Status Field                   : <Automatic>
-**                Interrupt Configuration Field            : <Automatic>
+**                Interrupt Configuration Field            : ISF flag and Interrupt on falling-edge.
 **                Pin Mux Field                            : <Automatic>
 **                Lock Field                               : <Automatic>
 **                Pull Enable Field                        : <Automatic>
@@ -989,7 +989,7 @@
 **              Pin 46: PTC14                              : 
 **                Custom name, Signal name                 : PTC14
 **                Interrupt Status Field                   : <Automatic>
-**                Interrupt Configuration Field            : ISF flag and Interrupt on rising-edge.
+**                Interrupt Configuration Field            : <Automatic>
 **                Pin Mux Field                            : <Automatic>
 **                Lock Field                               : <Automatic>
 **                Pull Enable Field                        : <Automatic>
@@ -1583,7 +1583,7 @@
 
 
 /*! @brief User number of configured pins */
-#define NUM_OF_CONFIGURED_PINS 9
+#define NUM_OF_CONFIGURED_PINS 10
 
 /*! @brief User configuration structure */
 extern pin_settings_config_t g_pin_mux_InitConfigArr[NUM_OF_CONFIGURED_PINS];

@@ -34,7 +34,7 @@
 /* User includes (#include below this line is not maintained by Processor Expert) */
 
 #define measurement_Interval 1000
-#define speed_Report_Interval 3000
+#define speed_Report_Interval 2500
 #define brake_signal_timeout 2000
 #define brake_actuator_timeout 5000
 
@@ -490,6 +490,140 @@ int randomInt(int a, int b) {
 
 
 
+				/*
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 * LIN
+	 */
+	#define USE_LIN_XCVR              (1U)
+	#define LIN_XCVR_ENABLE_PIN       (9UL)
+	#define LIN_XCVR_ENABLE_MASK      (0x1u << LIN_XCVR_ENABLE_PIN)
+	#define LIN_XCVR_ENABLE_GPIO_PORT (PTE)
+
+	/* (CLK (MHz)* timer period (us) / Prescaler) */
+	#define TIMER_COMPARE_VAL             (uint16_t)(2000U)
+	#define TIMER_TICKS_1US               (uint16_t)(4U)
+	#define DATA_SIZE                     (8U)
+	#define FRAME_SLAVE_RECEIVE_DATA      (1U)
+	#define FRAME_MASTER_RECEIVE_DATA     (2U)
+	#define FRAME_GO_TO_SLEEP             (3U)
+	#define TIMEOUT                       (500U)
+
+	#define LED_CMD1_ID   0x01
+	#define LED_CMD2_ID   0x02
+	#define LED_CMD3_ID   0x03
+	#define STATUS_REQ_ID 0x04
+
+	uint16_t timerOverflowInterruptCount = 0U;
+	volatile uint16_t capturedValue = 0U;
+	static volatile uint8_t g_lastId = 0U;
+
+	uint8_t rxBuff[DATA_SIZE] = { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 };
+	/*!
+	 * @brief LPTMR Interrupt Service Routine
+	 * The ISR will call LIN timeout service every 500us
+	 */
+	void LPTMR_ISR(void) {
+		/* Timer Interrupt Handler */
+		LIN_DRV_TimeoutService(INST_LIN1);
+		/* Increment overflow count */
+		timerOverflowInterruptCount++;
+		/* Clear compare flag */
+		LPTMR_DRV_ClearCompareFlag(INST_LPTMR1);
+	}
+
+	/*!
+	 * @brief Callback function to get time interval in nano seconds
+	 * @param[out] ns - number of nanoseconds passed since the last call of the function
+	 * @return dummy value
+	 */
+	uint32_t lin1TimerGetTimeIntervalCallback0(uint32_t *ns) {
+		static uint32_t previousCountValue = 0UL;
+		uint32_t counterValue;
+		counterValue = capturedValue;
+		*ns = ((uint32_t) (counterValue
+				+ timerOverflowInterruptCount * TIMER_COMPARE_VAL
+				- previousCountValue)) * 1000UL / TIMER_TICKS_1US;
+		timerOverflowInterruptCount = 0UL;
+		previousCountValue = counterValue;
+
+		return 0UL;
+	}
+
+	/**
+	 * Func:     CallbackHandler()
+	 * Desc:     Declare Callback handler function
+	 */
+	lin_callback_t LIN_Callback(uint32_t instance, lin_state_t *st) {
+		(void) instance;
+		lin_callback_t cb = st->Callback;
+
+		switch (st->currentEventId) {
+		case LIN_PID_OK:
+			LIN_DRV_SetTimeoutCounter(INST_LIN1, TIMEOUT);
+			  g_lastId = st->currentId;   // Cập nhật ID vừa nhận từ Master
+
+			    if (g_lastId == STATUS_REQ_ID) {
+			        uint8_t statusData[8] = {
+			            temperature_state,
+			            light_state,
+			            distance_state,
+			            door_state,
+			            0, 0, 0, 0
+			        };
+			        LIN_DRV_SendFrameData(INST_LIN1, statusData, 8);
+			    }
+			    break;
+
+		case LIN_RX_COMPLETED:
+
+
+			(void) LIN_DRV_GotoIdleState(INST_LIN1);
+			break;
+
+		case LIN_TX_COMPLETED:
+			(void) LIN_DRV_GotoIdleState(INST_LIN1);
+			break;
+
+		case LIN_CHECKSUM_ERROR:
+		case LIN_READBACK_ERROR:
+		case LIN_FRAME_ERROR:
+		case LIN_RECV_BREAK_FIELD_OK:
+			LIN_DRV_SetTimeoutCounter(INST_LIN1, TIMEOUT);
+			break;
+
+		default:
+			break;
+		}
+		return cb;
+	}
+
+	void LIN_init() {
+	#if USE_LIN_XCVR
+		/* Set LIN transceiver sleep pin direction */
+		PINS_DRV_SetPinsDirection(LIN_XCVR_ENABLE_GPIO_PORT, LIN_XCVR_ENABLE_MASK);
+		/* Wake up LIN transceiver */
+		PINS_DRV_SetPins(LIN_XCVR_ENABLE_GPIO_PORT, LIN_XCVR_ENABLE_MASK);
+	#endif
+
+		/* Initialize LIN network interface */
+		LIN_DRV_Init(INST_LIN1, &lin1_InitConfig0, &lin1_State);
+
+		/* Install callback function */
+		LIN_DRV_InstallCallback(INST_LIN1, (lin_callback_t) LIN_Callback);
+
+		/* Initialize LPTMR */
+		LPTMR_DRV_Init(INST_LPTMR1, &lpTmr1_config0, false);
+		INT_SYS_InstallHandler(LPTMR0_IRQn, LPTMR_ISR, (isr_t *) NULL);
+		INT_SYS_EnableIRQ(LPTMR0_IRQn);
+		LPTMR_DRV_StartCounter(INST_LPTMR1);
+	}
 
 /*!
   \brief The main function for the project.
@@ -525,6 +659,8 @@ int main(void)
     InterruptInit();
 
     FlexCANInit();
+
+    LIN_init();
 
 //    LpuartInit();
 
@@ -571,97 +707,14 @@ int main(void)
 
 		if (l_brake_flag == 1)
 		{
-			PINS_DRV_TogglePins(PTD, 1 << 15);
+//			PINS_DRV_TogglePins(PTD, 1 << 15);
 			HandleBrake(0, (uint8_t*) &l_brake_flag, (uint8_t*) &l_BrakeState, l_rps);
 		}
 		if (r_brake_flag == 1)
 		{
-			PINS_DRV_TogglePins(PTD, 1 << 16);
+//			PINS_DRV_TogglePins(PTD, 1 << 16);
 			HandleBrake(1, (uint8_t*) &r_brake_flag, (uint8_t*) &r_BrakeState, r_rps);
 		}
-
-//		/*               */
-//		if (l_brake_flag == 1) {
-//			PINS_DRV_TogglePins(PTD, 1<<16);
-//			if (l_BrakeState == BRAKE_WAIT_RESPONSE) {
-//				if (OSIF_GetMilliseconds() >= Brake_start + brake_signal_timeout) {
-//					l_BrakeState = BRAKE_FAULT_SIGNAL;
-//
-//					// send error to KIT1 by CAN
-//					 uint8_t brakeData[2] = {0, l_BrakeState};
-//					 SendCANData(TX_MAILBOX_BRAKE, TX_MSG_ID_BRAKE,  brakeData, 2);
-//
-//
-//
-//					l_brake_flag = 0;
-//				}
-//			} else if (l_BrakeState == BRAKE_RESPONSED) {
-//				if (l_rps == 0.00) {
-//					l_BrakeState = Brake_SUCCESSFUL;
-//
-//					// send state to KIT1 by CAN
-//					uint8_t brakeData[2] = {0, l_BrakeState};
-//					SendCANData(TX_MAILBOX_BRAKE, TX_MSG_ID_BRAKE,  brakeData, 2);
-//
-//
-//
-//					l_brake_flag = 0;
-//				} else {
-//					if (OSIF_GetMilliseconds() >= Brake_start + brake_actuator_timeout) {
-//						l_BrakeState = BRAKE_FAULT_ACTUATOR;
-//
-//						// send state to KIT1 by CAN
-//						uint8_t brakeData[2] = {0, l_BrakeState};
-//						SendCANData(TX_MAILBOX_BRAKE, TX_MSG_ID_BRAKE,  brakeData, 2);
-//
-//
-//						l_brake_flag = 0;
-//					}
-//				}
-//			}
-//
-//		}
-//
-//
-//		/*               */
-//		if (r_brake_flag == 1) {
-//			if (r_BrakeState == BRAKE_WAIT_RESPONSE) {
-//				if (OSIF_GetMilliseconds() >= Brake_start + brake_signal_timeout) {
-//					r_BrakeState = BRAKE_FAULT_SIGNAL;
-//
-//					// send error to KIT1 by CAN
-//					uint8_t brakeData[2] = {1, r_BrakeState};
-//					SendCANData(TX_MAILBOX_BRAKE, TX_MSG_ID_BRAKE,  brakeData, 2);
-//
-//
-//
-//					r_brake_flag = 0;
-//				}
-//			} else if (r_BrakeState == BRAKE_RESPONSED) {
-//				if (r_rps == 0.00) {
-//					r_BrakeState = Brake_SUCCESSFUL;
-//
-//					// send state to KIT1 by CAN
-//					uint8_t brakeData[2] = {1, r_BrakeState};
-//					SendCANData(TX_MAILBOX_BRAKE, TX_MSG_ID_BRAKE,  brakeData, 2);
-//
-//
-//
-//					r_brake_flag = 0;
-//				} else {
-//					if (OSIF_GetMilliseconds() >= Brake_start + brake_actuator_timeout) {
-//						r_BrakeState = BRAKE_FAULT_ACTUATOR;
-//
-//						// send state to KIT1 by CAN
-//						uint8_t brakeData[2] = {1, r_BrakeState};
-//						SendCANData(TX_MAILBOX_BRAKE, TX_MSG_ID_BRAKE,  brakeData, 2);
-//
-//						r_brake_flag = 0;
-//					}
-//				}
-//			}
-//
-//		}
 
 
 
@@ -669,14 +722,13 @@ int main(void)
 		if (OSIF_GetMilliseconds() >= reportSpeed_current + speed_Report_Interval)
 		{
 			/* report speed both motor by Can*/
-			uint8_t speed_left = (uint8_t)l_rps*50;
-			uint8_t speed_right = (uint8_t)r_rps*50;
+			uint8_t speed_left = (uint8_t)(int)(l_rps*50.0);
+			uint8_t speed_right = (uint8_t)(int)(r_rps*50.0);
 
 			uint8_t speedData[2] = {speed_left, speed_right};
 			SendCANData(TX_MAILBOX_SPEED, TX_MSG_ID_SPEED, speedData, 2);
 
 			reportSpeed_current = OSIF_GetMilliseconds();
-			for(int i = 0; i < 48000; i++);
 
 		}
 

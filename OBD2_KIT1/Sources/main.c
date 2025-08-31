@@ -61,7 +61,7 @@
       SENSOR_TEMP_ERROR         // Lỗi đ�?c cảm biến
   } sensor_temperature;
 
-  uint8_t temperature_state;
+  int temperature_state;
   //int temperature = 0;
 
   typedef enum {
@@ -71,7 +71,7 @@
       SENSOR_LIGHT_ERROR        // Lỗi cảm biến ánh sáng
   } sensor_light;
 
-  uint8_t light_state;
+  int light_state;
   //int light = 0;
 
   typedef enum {
@@ -81,7 +81,7 @@
       SENSOR_DISTANCE_ERROR     // Lỗi cảm biến khoảng cách
   } sensor_distance;
 
-  uint8_t distance_state;
+  int distance_state;
   //int distance = 0;
 
   typedef enum {
@@ -91,7 +91,7 @@
       DOOR_LOCKED,        // Cửa khóa
       DOOR_ERROR          // Lỗi cảm biến hoặc cơ cấu
   } sensor_OpenDoor;
-  uint8_t door_state;
+  int door_state;
 
   typedef enum{
   	Brake,                    //send to KIT3
@@ -135,6 +135,196 @@
 
 	// Th�?i gian gửi định kỳ
 	uint32_t lastSendTime = 0;
+
+
+	/*
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 * Lin
+	 *
+	 *
+	 *
+	 *
+	 *
+	 *
+	 */
+
+	#define USE_LIN_XCVR              (1)
+	#define LIN_XCVR_ENABLE_PIN       (9UL)
+	#define LIN_XCVR_ENABLE_MASK      (0x1u << LIN_XCVR_ENABLE_PIN)
+	#define LIN_XCVR_ENABLE_GPIO_PORT (PTE)
+	  /* (CLK (MHz)* timer period (us) / Prescaler) */
+	  #define TIMER_COMPARE_VAL             (uint16_t)(2000U)
+	  #define TIMER_TICKS_1US               (uint16_t)(4U)
+	  #define DATA_SIZE                     (8U)
+	  #define FRAME_SLAVE_RECEIVE_DATA      (1U)
+	  #define FRAME_MASTER_RECEIVE_DATA     (2U)
+	  #define FRAME_GO_TO_SLEEP             (3U)
+	  #define TIMEOUT                       (500U)
+
+	  uint16_t timerOverflowInterruptCount = 0U;
+	  volatile bool wakeupSignalFlag = false;
+
+	#define LED_CMD1_ID   0x01
+	#define LED_CMD2_ID   0x02
+	#define LED_CMD3_ID   0x03
+	#define STATUS_REQ_ID 0x04
+
+	//volatile bool btn1_flag = false, btn2_flag = false, btn3_flag = false;
+//	int lin_rx_done = 1;
+	uint8_t lin_status[4];
+
+
+
+
+	/*!
+	 * @brief LPTMR Interrupt Service Routine
+	 * The ISR will call LIN timeout service every 500us
+	 */
+	void LPTMR_ISR(void)
+	{
+	    /* Timer Interrupt Handler */
+	    LIN_DRV_TimeoutService(INST_LIN1);
+	    /* Increment overflow count */
+	    timerOverflowInterruptCount++;
+	    /* Clear compare flag */
+	    LPTMR_DRV_ClearCompareFlag(INST_LPTMR1);
+	}
+
+	/*!
+	 * @brief Callback function to get time interval in nano seconds
+	 * @param[out] ns - number of nanoseconds passed since the last call of the function
+	 * @return dummy value
+	 */
+	uint32_t lin1TimerGetTimeIntervalCallback0(uint32_t *ns)
+	{
+	    static uint32_t previousCountValue = 0UL;
+	    uint32_t counterValue;
+
+	    counterValue = LPTMR_DRV_GetCounterValueByCount(INST_LPTMR1);
+	    *ns = ((uint32_t)(counterValue + timerOverflowInterruptCount * TIMER_COMPARE_VAL - previousCountValue)) * 1000U / TIMER_TICKS_1US;
+	    timerOverflowInterruptCount = 0UL;
+	    previousCountValue = counterValue;
+
+	    return 0UL;
+	}
+
+	static volatile uint8_t g_lastId = 0U;
+	/* Callback LIN Master */
+	lin_callback_t LIN_Callback(uint32_t instance, lin_state_t * lin1_State)
+	{
+		(void)instance;
+
+		    lin_callback_t callbackCurrent;
+		    callbackCurrent = lin1_State->Callback;
+
+			switch (lin1_State->currentEventId) {
+			case LIN_PID_OK:
+	            /* Set timeout */
+	            LIN_DRV_SetTimeoutCounter(INST_LIN1, TIMEOUT);
+	            g_lastId = lin1_State->currentId;
+				if (lin1_State->currentId == STATUS_REQ_ID) {
+
+
+					LIN_DRV_ReceiveFrameData(INST_LIN1, lin_status, 8); //
+
+
+				}
+
+
+				if (lin1_State->currentId == LED_CMD1_ID) {
+					uint8_t tx_data[8] = {0 ,0, 0, 0, 0, 0, 0, 0};
+					tx_data[0] = air_conditioning_state;
+					LIN_DRV_SendFrameData(INST_LIN1, tx_data, 8);
+				}
+				if (lin1_State->currentId == LED_CMD2_ID) {
+					uint8_t tx_data[8] = {0 ,0, 0, 0, 0, 0, 0, 0};
+					tx_data[1] = headlight_state;
+					LIN_DRV_SendFrameData(INST_LIN1, tx_data, 8);
+				}
+				if (lin1_State->currentId == LED_CMD3_ID) {
+					uint8_t tx_data[8] = {0 ,0, 0, 0, 0, 0, 0, 0};
+					tx_data[2] = wiper_state;
+					LIN_DRV_SendFrameData(INST_LIN1, tx_data, 8);
+				}
+
+					break;
+				case LIN_PID_ERROR:
+					break;
+				case LIN_TX_COMPLETED:
+
+					LIN_DRV_GotoIdleState(INST_LIN1);
+					break;
+
+				case LIN_RX_COMPLETED:
+					/* Go to idle mode */
+					if (g_lastId == STATUS_REQ_ID) {
+						for (int i = 0; i < 4; i++)
+							lin_status[i] = lin1_State->rxBuff[i];
+
+						flag_sensor_changed = 1;
+					}
+					LIN_DRV_GotoIdleState(INST_LIN1);
+					break;
+		        case LIN_CHECKSUM_ERROR:
+		        case LIN_READBACK_ERROR:
+		        case LIN_FRAME_ERROR:
+		        case LIN_RECV_BREAK_FIELD_OK:
+		            /* Set timeout */
+		            LIN_DRV_SetTimeoutCounter(INST_LIN1, TIMEOUT);
+		            break;
+		        case LIN_WAKEUP_SIGNAL:
+		            break;
+		        case LIN_SYNC_ERROR:
+		        case LIN_BAUDRATE_ADJUSTED:
+		        case LIN_NO_EVENT:
+		        case LIN_SYNC_OK:
+		        default:
+		            break;
+		    }
+		    return callbackCurrent;
+		}
+
+
+		void Lin_Init() {
+		#if USE_LIN_XCVR
+			/* Set LIN transceiver sleep pin direction */
+			PINS_DRV_SetPinsDirection(LIN_XCVR_ENABLE_GPIO_PORT, LIN_XCVR_ENABLE_MASK);
+			/* Wake up LIN transceiver */
+			PINS_DRV_SetPins(LIN_XCVR_ENABLE_GPIO_PORT, LIN_XCVR_ENABLE_MASK);
+		#endif
+			/* Initialize LIN network interface */
+			LIN_DRV_Init(INST_LIN1, &lin1_InitConfig0, &lin1_State);
+
+			/* Install callback function */
+			LIN_DRV_InstallCallback(INST_LIN1, (lin_callback_t) LIN_Callback);
+
+			LIN_DRV_MasterSendHeader(INST_LIN1, STATUS_REQ_ID);
+
+			/* Initialize LPTMR */
+			LPTMR_DRV_Init(INST_LPTMR1, &lpTmr1_config0, false);
+			INT_SYS_InstallHandler(LPTMR0_IRQn, LPTMR_ISR, (isr_t *) NULL);
+			INT_SYS_EnableIRQ(LPTMR0_IRQn);
+			LPTMR_DRV_StartCounter(INST_LPTMR1);
+
+		}
+
+
+
+
+
+
+
+
+
 
 
 
@@ -520,7 +710,10 @@ void RxCallback(void *driverState, uart_event_t event, void *userData) {
 
   		// send command by LIN
 
-//  		PINS_DRV_TogglePins(PTD, 1 << 15);
+
+  		LIN_DRV_MasterSendHeader(INST_LIN1, LED_CMD1_ID);
+
+
   		PINS_DRV_ClearPinIntFlagCmd(PORTC, 12);
   	}
 
@@ -530,26 +723,27 @@ void RxCallback(void *driverState, uart_event_t event, void *userData) {
   		wiper_state ^= 1;
 
   		// send command by LIN
+      	LIN_DRV_MasterSendHeader(INST_LIN1, LED_CMD2_ID);
 
-//  		PINS_DRV_TogglePins(PTD, 1 << 16);
+
+
   		PINS_DRV_ClearPinIntFlagCmd(PORTC, 13);
   	}
 
-  	// PC14
-  	if (flags & (1 << 14)) {
-  		// Xử lý ngắt từ PC14
+  	// PC15
+  	if (flags & (1 << 15)) {
+  		// Xử lý ngắt từ PC15
   		headlight_state ^= 1;
 
   		// send command by LIN
+  		LIN_DRV_MasterSendHeader(INST_LIN1, LED_CMD3_ID);
 
-
-  		PINS_DRV_ClearPinIntFlagCmd(PORTC, 14);
+  		PINS_DRV_ClearPinIntFlagCmd(PORTC, 15);
   	}
 
 
 
   }
-
 
 
 
@@ -604,8 +798,6 @@ void RxCallback(void *driverState, uart_event_t event, void *userData) {
 
 
 
-
-
 /*!
   \brief The main function for the project.
   \details The startup initialization sequence is the following:
@@ -631,17 +823,17 @@ int main(void)
     InterruptInit();
 	FlexCANInit();
 
+	Lin_Init();
 
 
-
-
+	OSIF_TimeDelay(1);
 
   /* For example: for(;;) { } */
 	while (1) {
-//		uint32_t now = OSIF_GetMilliseconds();
+		uint32_t now = OSIF_GetMilliseconds();
 //
 		// Kiểm tra th�?i gian định kỳ
-//		if (now - lastSendTime >= 100) {
+
 		if (send_speed) {
 			for (int i = 0; i < 48000; i++);
 			uint8_t payload[2];
@@ -673,6 +865,12 @@ int main(void)
 			}
 //			for(int i = 0; i < 4800000; i++);
 			if (flag_sensor_changed) {
+
+				temperature_sensor_state = lin_status[0];
+				light_sensor_state = lin_status[1];
+				distance_sensor_state = lin_status[2];
+				OpenDoor_sensor_state = lin_status[3];
+
 				sendSensors();
 				flag_sensor_changed = 0;
 
@@ -683,6 +881,7 @@ int main(void)
 				flag_device_changed = 0;
 
 			}
+
 //			for(int i = 0; i < 4800000; i++);
 //			char* str = "DISTANCE:FAR;LIGHT:NORMAL;HUMIDITY:NORMAL;DOOR:OPENED\n";
 //			LPUART_DRV_SendData(INST_LPUART1, (const uint8_t *)str, strlen(str));
@@ -691,6 +890,10 @@ int main(void)
 //			lastSendTime = now;
 //		}
 
+		if (now - lastSendTime >= 15000) {
+			LIN_DRV_MasterSendHeader(INST_LIN1, STATUS_REQ_ID);
+			lastSendTime = now;
+		}
 	}
 
 

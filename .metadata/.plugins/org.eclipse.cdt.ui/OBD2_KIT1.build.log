@@ -1,11 +1,11 @@
-15:07:27 **** Incremental Build of configuration Debug_FLASH for project OBD2_KIT1 ****
+21:52:46 **** Incremental Build of configuration Debug_FLASH for project OBD2_KIT1 ****
 make -j12 all 
 Invoking: Standard S32DS Print Size
 arm-none-eabi-size --format=berkeley OBD2_KIT1.elf
    text	   data	    bss	    dec	    hex	filename
-  39148	   1040	   3872	  44060	   ac1c	OBD2_KIT1.elf
+  44068	   1104	   4000	  49172	   c014	OBD2_KIT1.elf
 Finished building: OBD2_KIT1.siz
  
 
-15:07:27 Build Finished (took 231ms)
+21:52:46 Build Finished (took 373ms)
 

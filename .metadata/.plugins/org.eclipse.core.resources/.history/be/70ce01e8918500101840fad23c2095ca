@@ -1,0 +1,62 @@
+<CodeGenerationInfo>
+  <ToolchainSettings>
+    <option>
+      <name>PE_G_4PEx_ToolChain_C_Compiler_Includes</name>
+      <values lines_count="6">
+        <Line>"${ProjDirPath}/SDK/platform/drivers/src/clock/S32K1xx"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/devices"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/devices/common"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/devices/S32K144/include"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/devices/S32K144/startup"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/drivers/inc"</Line>
+      </values>
+    </option>
+    <option>
+      <name>PE_G_4PEx_ilg_gnuarmeclipse_managedbuild_cross_option_c_compiler_defs</name>
+      <values lines_count="1">
+        <Line>"CPU_S32K144_100"</Line>
+      </values>
+    </option>
+  </ToolchainSettings>
+  <GeneratedFilesList>
+    <GeneratedByPE>
+      <File Name="SDK/platform/drivers/inc/clock_manager.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773401" FileType="1048576" />
+      <File Name="Generated_Code/Cpu.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773577" FileType="45637" CompNumb="1" />
+      <File Name="Generated_Code/Cpu.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773573" FileType="45637" CompNumb="1" />
+      <File Name="SDK/platform/devices/S32K144/include/S32K144.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773556" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/scg_hw_access.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773350" FileType="1048576" />
+      <File Name="SDK/platform/devices/S32K144/include/S32K144_features.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773540" FileType="1048576" />
+      <File Name="SDK/platform/devices/S32K144/startup/system_S32K144.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773511" FileType="1048576" />
+      <File Name="SDK/platform/drivers/inc/pins_driver.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773188" FileType="1048576" />
+      <File Name="Generated_Code/pin_mux.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773593" FileType="45637" CompNumb="2" />
+      <File Name="SDK/platform/devices/S32K144/startup/system_S32K144.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773518" FileType="1048576" />
+      <File Name="SDK/platform/drivers/inc/interrupt_manager.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773265" FileType="1048576" />
+      <File Name="SDK/platform/devices/callbacks.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773451" FileType="1048576" />
+      <File Name="Generated_Code/pin_mux.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773590" FileType="45637" CompNumb="2" />
+      <File Name="Documentation/OBD2_KIT1_Settings.xml" FileDate="2025-08-30, 18:02:53" FileAge="1756551773606" FileType="3072" />
+      <File Name="SDK/platform/devices/device_registers.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773442" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/pins/pins_gpio_hw_access.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773169" FileType="1048576" />
+      <File Name="Generated_Code/clockMan1.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773587" FileType="45637" CompNumb="3" />
+      <File Name="SDK/platform/devices/devassert.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773418" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/pcc_hw_access.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773318" FileType="1048576" />
+      <File Name="Generated_Code/clockMan1.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773581" FileType="45637" CompNumb="3" />
+      <File Name="SDK/platform/devices/common/s32_core_cm4.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773469" FileType="1048576" />
+      <File Name="SDK/platform/devices/status.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773430" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/pins/pins_port_hw_access.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773229" FileType="1048576" />
+      <File Name="Sources/main.c" FileDate="2025-08-30, 18:02:15" FileAge="1756551735519" FileType="128" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/smc_hw_access.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773378" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/clock_S32K1xx.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773308" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/pins/pins_port_hw_access.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773199" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/clock_S32K1xx.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773290" FileType="1048576" />
+      <File Name="SDK/platform/devices/startup.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773471" FileType="1048576" />
+      <File Name="SDK/platform/drivers/inc/clock.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773387" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/pins/pins_driver.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773152" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/sim_hw_access.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773369" FileType="1048576" />
+      <File Name="Documentation/OBD2_KIT1.txt" FileDate="2025-08-30, 18:02:53" FileAge="1756551773614" FileType="3072" />
+      <File Name="SDK/platform/devices/startup.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773493" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/pmc_hw_access.h" FileDate="2025-08-30, 18:02:53" FileAge="1756551773331" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/interrupt/interrupt_manager.c" FileDate="2025-08-30, 18:02:53" FileAge="1756551773250" FileType="1048576" />
+    </GeneratedByPE>
+  </GeneratedFilesList>
+  <CodeGenReference>1</CodeGenReference>
+</CodeGenerationInfo>

@@ -7,7 +7,7 @@
 **     Version     : Component 1.2.0, Driver 1.4, CPU db: 3.00.000
 **     Repository  : SDK_S32K1xx_15
 **     Compiler    : GNU C Compiler
-**     Date/Time   : 2025-08-29, 16:41, # CodeGen: 7
+**     Date/Time   : 2025-08-31, 00:15, # CodeGen: 16
 **     Abstract    :
 **
 **
@@ -132,6 +132,47 @@ pin_settings_config_t g_pin_mux_InitConfigArr[NUM_OF_CONFIGURED_PINS] =
         .initValue     = 0u,
     },
     {
+        .base          = PORTE,
+        .pinPortIdx    = 9u,
+        .pullConfig    = PORT_INTERNAL_PULL_NOT_ENABLED,
+        .passiveFilter = false,
+        .driveSelect   = PORT_LOW_DRIVE_STRENGTH,
+        .mux           = PORT_MUX_AS_GPIO,
+        .pinLock       = false,
+        .intConfig     = PORT_DMA_INT_DISABLED,
+        .clearIntFlag  = false,
+        .gpioBase      = PTE,
+        .direction     = GPIO_OUTPUT_DIRECTION,
+        .digitalFilter = false,
+        .initValue     = 0u,
+    },
+    {
+        .base          = PORTD,
+        .pinPortIdx    = 7u,
+        .pullConfig    = PORT_INTERNAL_PULL_NOT_ENABLED,
+        .passiveFilter = false,
+        .driveSelect   = PORT_LOW_DRIVE_STRENGTH,
+        .mux           = PORT_MUX_ALT2,
+        .pinLock       = false,
+        .intConfig     = PORT_DMA_INT_DISABLED,
+        .clearIntFlag  = false,
+        .gpioBase      = NULL,
+        .digitalFilter = false,
+    },
+    {
+        .base          = PORTD,
+        .pinPortIdx    = 6u,
+        .pullConfig    = PORT_INTERNAL_PULL_NOT_ENABLED,
+        .passiveFilter = false,
+        .driveSelect   = PORT_LOW_DRIVE_STRENGTH,
+        .mux           = PORT_MUX_ALT2,
+        .pinLock       = false,
+        .intConfig     = PORT_DMA_INT_DISABLED,
+        .clearIntFlag  = false,
+        .gpioBase      = NULL,
+        .digitalFilter = false,
+    },
+    {
         .base          = PORTD,
         .pinPortIdx    = 10u,
         .pullConfig    = PORT_INTERNAL_PULL_NOT_ENABLED,
@@ -142,7 +183,7 @@ pin_settings_config_t g_pin_mux_InitConfigArr[NUM_OF_CONFIGURED_PINS] =
         .intConfig     = PORT_DMA_INT_DISABLED,
         .clearIntFlag  = false,
         .gpioBase      = NULL,
-        .digitalFilter = false,
+        .digitalFilter = true,
     },
     {
         .base          = PORTC,
@@ -183,7 +224,7 @@ pin_settings_config_t g_pin_mux_InitConfigArr[NUM_OF_CONFIGURED_PINS] =
         .intConfig     = PORT_DMA_INT_DISABLED,
         .clearIntFlag  = false,
         .gpioBase      = NULL,
-        .digitalFilter = false,
+        .digitalFilter = true,
     },
     {
         .base          = PORTC,

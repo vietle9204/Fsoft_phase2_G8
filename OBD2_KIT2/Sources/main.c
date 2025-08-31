@@ -235,8 +235,154 @@ void stop() {
 
 
 
+/*
+ *
+ *
+ *
+ *
+ *
+ *
+ *
+ *
+ * LIN
+ */
+#define USE_LIN_XCVR              (1U)
+#define LIN_XCVR_ENABLE_PIN       (9UL)
+#define LIN_XCVR_ENABLE_MASK      (0x1u << LIN_XCVR_ENABLE_PIN)
+#define LIN_XCVR_ENABLE_GPIO_PORT (PTE)
+
+  /* (CLK (MHz)* timer period (us) / Prescaler) */
+  #define TIMER_COMPARE_VAL             (uint16_t)(2000U)
+  #define TIMER_TICKS_1US               (uint16_t)(4U)
+  #define DATA_SIZE                     (8U)
+  #define FRAME_SLAVE_RECEIVE_DATA      (1U)
+  #define FRAME_MASTER_RECEIVE_DATA     (2U)
+  #define FRAME_GO_TO_SLEEP             (3U)
+  #define TIMEOUT                       (500U)
 
 
+#define LED_CMD1_ID   0x01
+#define LED_CMD2_ID   0x02
+#define LED_CMD3_ID   0x03
+#define STATUS_REQ_ID 0x04
+
+  uint16_t timerOverflowInterruptCount = 0U;
+  volatile uint16_t capturedValue = 0U;
+  static volatile uint8_t g_lastId = 0U;
+
+  uint8_t rxBuff[DATA_SIZE] = {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};
+  /*!
+   * @brief LPTMR Interrupt Service Routine
+   * The ISR will call LIN timeout service every 500us
+   */
+  void LPTMR_ISR(void)
+  {
+      /* Timer Interrupt Handler */
+      LIN_DRV_TimeoutService(INST_LIN1);
+      /* Increment overflow count */
+      timerOverflowInterruptCount++;
+      /* Clear compare flag */
+      LPTMR_DRV_ClearCompareFlag(INST_LPTMR1);
+  }
+
+  /*!
+   * @brief Callback function to get time interval in nano seconds
+   * @param[out] ns - number of nanoseconds passed since the last call of the function
+   * @return dummy value
+   */
+  uint32_t lin1TimerGetTimeIntervalCallback0(uint32_t *ns)
+  {
+      static uint32_t previousCountValue = 0UL;
+      uint32_t counterValue;
+      counterValue = capturedValue;
+      *ns = ((uint32_t)(counterValue + timerOverflowInterruptCount * TIMER_COMPARE_VAL - previousCountValue)) * 1000UL / TIMER_TICKS_1US;
+      timerOverflowInterruptCount = 0UL;
+      previousCountValue = counterValue;
+
+      return 0UL;
+  }
+
+  /**
+  * Func:     CallbackHandler()
+  * Desc:     Declare Callback handler function
+  */
+  lin_callback_t LIN_Callback(uint32_t instance, lin_state_t *st)
+  {
+      (void)instance;
+      lin_callback_t cb = st->Callback;
+
+      switch (st->currentEventId)
+      {
+          case LIN_PID_OK:
+			LIN_DRV_SetTimeoutCounter(INST_LIN1, TIMEOUT);
+			g_lastId = st->currentId;
+              // Các ID mà slave cần NHẬN data từ master:
+              if ((g_lastId == LED_CMD1_ID) ||
+                  (g_lastId == LED_CMD2_ID) ||
+                  (g_lastId == LED_CMD3_ID))
+              {
+                  // Bắt đầu nhận đủ 8 byte (không đ�?c ngay!)
+                  (void)LIN_DRV_ReceiveFrameData(INST_LIN1, rxBuff, 8);
+              }
+              break;
+
+          case LIN_RX_COMPLETED:
+              // Dữ liệu đã sẵn sàng trong rxBuff
+              if (g_lastId == LED_CMD1_ID) {
+                  if (rxBuff[0]) PINS_DRV_ClearPins(PTD, (1u<<0));   // LED ON (active-low)
+                  else           PINS_DRV_SetPins  (PTD, (1u<<0));   // LED OFF
+              } else if (g_lastId == LED_CMD2_ID) {
+                  if (rxBuff[1]) PINS_DRV_ClearPins(PTD, (1u<<15));
+                  else           PINS_DRV_SetPins  (PTD, (1u<<15));
+              } else if (g_lastId == LED_CMD3_ID) {
+                  if (rxBuff[2]) PINS_DRV_ClearPins(PTD, (1u<<16));
+                  else           PINS_DRV_SetPins  (PTD, (1u<<16));
+              }
+
+              (void)LIN_DRV_GotoIdleState(INST_LIN1);
+              break;
+
+          case LIN_TX_COMPLETED:
+              (void)LIN_DRV_GotoIdleState(INST_LIN1);
+              break;
+
+          case LIN_CHECKSUM_ERROR:
+          case LIN_READBACK_ERROR:
+          case LIN_FRAME_ERROR:
+          case LIN_RECV_BREAK_FIELD_OK:
+              LIN_DRV_SetTimeoutCounter(INST_LIN1, TIMEOUT);
+              break;
+
+          default:
+              break;
+      }
+      return cb;
+  }
+
+
+  void LIN_init()
+  {
+#if USE_LIN_XCVR
+  		/* Set LIN transceiver sleep pin direction */
+  		PINS_DRV_SetPinsDirection(LIN_XCVR_ENABLE_GPIO_PORT, LIN_XCVR_ENABLE_MASK);
+  		/* Wake up LIN transceiver */
+  		PINS_DRV_SetPins(LIN_XCVR_ENABLE_GPIO_PORT, LIN_XCVR_ENABLE_MASK);
+  	#endif
+
+
+      	 /* Initialize LIN network interface */
+      	    LIN_DRV_Init(INST_LIN1, &lin1_InitConfig0, &lin1_State);
+
+      	    /* Install callback function */
+      	    LIN_DRV_InstallCallback(INST_LIN1, (lin_callback_t)LIN_Callback);
+
+
+      	    /* Initialize LPTMR */
+      	    LPTMR_DRV_Init(INST_LPTMR1, &lpTmr1_config0, false);
+      	    INT_SYS_InstallHandler(LPTMR0_IRQn, LPTMR_ISR, (isr_t *)NULL);
+      	    INT_SYS_EnableIRQ(LPTMR0_IRQn);
+      	    LPTMR_DRV_StartCounter(INST_LPTMR1);
+  }
 
 
 
@@ -612,6 +758,8 @@ int main(void)
 						Right_motor_reverse_GPIO_port, Right_motor_reverse_GPIO_PIN);
 
 	FlexCANInit();
+
+	LIN_init();
 
   /* For example: for(;;) { } */
 

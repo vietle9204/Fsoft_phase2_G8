@@ -71,12 +71,53 @@
       <EmptySection_DummyValue />
     </Events>
   </Bean>
-  <Bean name="canCom1" type="flexcan">
+  <Bean name="lin1" type="lin">
     <Enabled v="Y" />
     <Properties>
-      <Component_name v="canCom1" />
-      <Device v="CAN0" />
-      <Component_version v="S32_SDK_S32K14x" />
+      <Component_name v="lin1" />
+      <Device v="LPUART2" />
+      <Component_version v="S32_SDK" />
+    </Properties>
+    <Methods>
+      <EmptySection_DummyValue />
+    </Methods>
+    <Events>
+      <EmptySection_DummyValue />
+    </Events>
+  </Bean>
+  <Bean name="osif1" type="osif">
+    <Enabled v="Y" />
+    <Properties>
+      <Component_name v="osif1" />
+      <Component_version v="osifcommon" />
+    </Properties>
+    <Methods>
+      <EmptySection_DummyValue />
+    </Methods>
+    <Events>
+      <EmptySection_DummyValue />
+    </Events>
+  </Bean>
+  <Bean name="lpTmr1" type="lptmr">
+    <Enabled v="Y" />
+    <Properties>
+      <Component_name v="lpTmr1" />
+      <Device v="LPTMR0" />
+      <Component_version v="S32K144_SDK01" />
+    </Properties>
+    <Methods>
+      <EmptySection_DummyValue />
+    </Methods>
+    <Events>
+      <EmptySection_DummyValue />
+    </Events>
+  </Bean>
+  <Bean name="lpuart1" type="lpuart">
+    <Enabled v="Y" />
+    <Properties>
+      <Component_name v="lpuart1" />
+      <Device v="LPUART1" />
+      <Component_version v="S32K144_SDK01" />
     </Properties>
     <Methods>
       <EmptySection_DummyValue />
@@ -99,25 +140,12 @@
       <EmptySection_DummyValue />
     </Events>
   </Bean>
-  <Bean name="osif1" type="osif">
+  <Bean name="canCom1" type="flexcan">
     <Enabled v="Y" />
     <Properties>
-      <Component_name v="osif1" />
-      <Component_version v="osifcommon" />
-    </Properties>
-    <Methods>
-      <EmptySection_DummyValue />
-    </Methods>
-    <Events>
-      <EmptySection_DummyValue />
-    </Events>
-  </Bean>
-  <Bean name="lpuart1" type="lpuart">
-    <Enabled v="Y" />
-    <Properties>
-      <Component_name v="lpuart1" />
-      <Device v="LPUART1" />
-      <Component_version v="S32K144_SDK01" />
+      <Component_name v="canCom1" />
+      <Device v="CAN0" />
+      <Component_version v="S32_SDK_S32K14x" />
     </Properties>
     <Methods>
       <EmptySection_DummyValue />

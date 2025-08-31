@@ -7,7 +7,7 @@
 **     Version     : Component 1.2.0, Driver 1.4, CPU db: 3.00.000
 **     Repository  : SDK_S32K1xx_15
 **     Compiler    : GNU C Compiler
-**     Date/Time   : 2025-08-29, 15:58, # CodeGen: 17
+**     Date/Time   : 2025-08-30, 15:37, # CodeGen: 21
 **     Abstract    :
 **
 **     Settings    :
@@ -380,8 +380,8 @@
 **                  Direction                              : <Automatic>
 **                  Pin 8                                  : <Automatic>
 **                  Direction                              : <Automatic>
-**                  Pin 9                                  : <Automatic>
-**                  Direction                              : <Automatic>
+**                  Pin 9                                  : PTE9
+**                  Direction                              : Output
 **                  Pin 10                                 : <Automatic>
 **                  Direction                              : <Automatic>
 **                  Pin 11                                 : <Automatic>
@@ -488,9 +488,9 @@
 **                LPUART2                                  : 
 **                  Clear to Send                          : <Automatic>
 **                  Request to Send                        : <Automatic>
-**                  Receive Data                           : <Automatic>
-**                  Transmit Data                          : <Automatic>
-**                  Direction                              : <Automatic>
+**                  Receive Data                           : PTD6
+**                  Transmit Data                          : PTD7
+**                  Direction                              : Output
 **              Peripheral Type MCM                        : 
 **                Custom name                              : MCM
 **              Peripheral Type MPU                        : 
@@ -1583,7 +1583,7 @@
 
 
 /*! @brief User number of configured pins */
-#define NUM_OF_CONFIGURED_PINS 15
+#define NUM_OF_CONFIGURED_PINS 18
 
 /*! @brief User configuration structure */
 extern pin_settings_config_t g_pin_mux_InitConfigArr[NUM_OF_CONFIGURED_PINS];
